@@ -1306,8 +1306,7 @@ def print_menu() -> None:
     print("\n[1] Full Evaluation (6 months, includes C-class)")
     print("[2] M-class Only (6 months, M/X only)")
     print("[3] Fast Test (3 months)")
-    print("[4] Accumulated Damage Only (uses existing results CSVs)")
-    print("[5] Mission Profile Experiment (10-year solar cycle, 3 scenarios)")
+    print("[4] Mission Profile Experiment (10-year solar cycle, 3 scenarios)")
     print("[0] Exit")
     print()
 
@@ -1374,7 +1373,7 @@ def run_evaluation(data_months: int = 6, classification_type: str = 'binary_c') 
     results_acc_df = evaluate_models_accumulated(
         hdc, ml_models, scaler, X_test, y_test, flip_rates)
 
-    output_dir = "results"
+    output_dir = os.path.join("results", "Trial 1")
     os.makedirs(output_dir, exist_ok=True)
 
     results_df.to_csv(os.path.join(output_dir, 'results_transient.csv'), index=False)
@@ -1455,7 +1454,7 @@ def run_mission_profile(data_months: int = 6,
     mission_df = evaluate_mission_profile(
         hdc, ml_models, scaler, X_test, y_test, verbose=True)
 
-    output_dir = "results"
+    output_dir = os.path.join("results", "Trial 2")
     os.makedirs(output_dir, exist_ok=True)
     mission_df.to_csv(
         os.path.join(output_dir, 'results_mission_profile.csv'), index=False)
@@ -1480,17 +1479,6 @@ def main() -> None:
         elif choice == '3':
             run_evaluation(3, 'binary_c')
         elif choice == '4':
-            t_path = os.path.join('results', 'results_transient.csv')
-            a_path = os.path.join('results', 'results_accumulated.csv')
-            if not os.path.exists(t_path) or not os.path.exists(a_path):
-                print("No existing results found. Run option [1], [2], or [3] first.")
-            else:
-                t_df = pd.read_csv(t_path)
-                a_df = pd.read_csv(a_path)
-                generate_accumulated_visualizations(t_df, a_df, 'results')
-                print("Done. Saved to results/")
-            input("\nPress Enter...")
-        elif choice == '5':
             run_mission_profile(6, 'binary_c')
         else:
             print("Invalid")
