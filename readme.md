@@ -71,7 +71,6 @@ On first run, the script will automatically download ~480 MB of GOES-16 X-ray fl
 [1] Full Evaluation (6 months, C-class and above)
 [2] M-class Only (6 months, M/X flares only)
 [3] Fast Test (3 months)
-[4] Accumulated Damage Only (re-generates Trial 1 plots from existing CSVs)
 [5] Mission Profile Experiment (Trial 2 — 10-year solar cycle simulation)
 ```
 
