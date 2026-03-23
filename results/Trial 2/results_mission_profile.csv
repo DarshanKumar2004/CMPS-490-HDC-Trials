@@ -1,0 +1,1477 @@
+Scenario,Orbit,Year,Phase,Total Flips,Model,Accuracy
+A: Launch at Solar Minimum,0,0.0,Solar Minimum,1,HDC,0.9441666666666667
+A: Launch at Solar Minimum,0,0.0,Solar Minimum,1,Random Forest,0.9783333333333334
+A: Launch at Solar Minimum,0,0.0,Solar Minimum,1,SVM,0.9683333333333334
+A: Launch at Solar Minimum,0,0.0,Solar Minimum,1,Neural Network,0.97
+A: Launch at Solar Minimum,30,0.08,Solar Minimum,31,HDC,0.945
+A: Launch at Solar Minimum,30,0.08,Solar Minimum,31,Random Forest,0.9741666666666666
+A: Launch at Solar Minimum,30,0.08,Solar Minimum,31,SVM,0.9683333333333334
+A: Launch at Solar Minimum,30,0.08,Solar Minimum,31,Neural Network,0.97
+A: Launch at Solar Minimum,60,0.16,Solar Minimum,61,HDC,0.9458333333333333
+A: Launch at Solar Minimum,60,0.16,Solar Minimum,61,Random Forest,0.8416666666666667
+A: Launch at Solar Minimum,60,0.16,Solar Minimum,61,SVM,0.9683333333333334
+A: Launch at Solar Minimum,60,0.16,Solar Minimum,61,Neural Network,0.9716666666666667
+A: Launch at Solar Minimum,90,0.25,Solar Minimum,91,HDC,0.9458333333333333
+A: Launch at Solar Minimum,90,0.25,Solar Minimum,91,Random Forest,0.6783333333333333
+A: Launch at Solar Minimum,90,0.25,Solar Minimum,91,SVM,0.9691666666666666
+A: Launch at Solar Minimum,90,0.25,Solar Minimum,91,Neural Network,0.9708333333333333
+A: Launch at Solar Minimum,120,0.33,Solar Minimum,121,HDC,0.9458333333333333
+A: Launch at Solar Minimum,120,0.33,Solar Minimum,121,Random Forest,0.5725
+A: Launch at Solar Minimum,120,0.33,Solar Minimum,121,SVM,0.9691666666666666
+A: Launch at Solar Minimum,120,0.33,Solar Minimum,121,Neural Network,0.9708333333333333
+A: Launch at Solar Minimum,150,0.41,Solar Minimum,151,HDC,0.9458333333333333
+A: Launch at Solar Minimum,150,0.41,Solar Minimum,151,Random Forest,0.5266666666666666
+A: Launch at Solar Minimum,150,0.41,Solar Minimum,151,SVM,0.9675
+A: Launch at Solar Minimum,150,0.41,Solar Minimum,151,Neural Network,0.9691666666666666
+A: Launch at Solar Minimum,180,0.49,Solar Minimum,181,HDC,0.9466666666666667
+A: Launch at Solar Minimum,180,0.49,Solar Minimum,181,Random Forest,0.4925
+A: Launch at Solar Minimum,180,0.49,Solar Minimum,181,SVM,0.97
+A: Launch at Solar Minimum,180,0.49,Solar Minimum,181,Neural Network,0.9691666666666666
+A: Launch at Solar Minimum,210,0.58,Solar Minimum,211,HDC,0.945
+A: Launch at Solar Minimum,210,0.58,Solar Minimum,211,Random Forest,0.4675
+A: Launch at Solar Minimum,210,0.58,Solar Minimum,211,SVM,0.9725
+A: Launch at Solar Minimum,210,0.58,Solar Minimum,211,Neural Network,0.9716666666666667
+A: Launch at Solar Minimum,240,0.66,Solar Minimum,241,HDC,0.9475
+A: Launch at Solar Minimum,240,0.66,Solar Minimum,241,Random Forest,0.45166666666666666
+A: Launch at Solar Minimum,240,0.66,Solar Minimum,241,SVM,0.9666666666666667
+A: Launch at Solar Minimum,240,0.66,Solar Minimum,241,Neural Network,0.9616666666666667
+A: Launch at Solar Minimum,270,0.74,Solar Minimum,271,HDC,0.945
+A: Launch at Solar Minimum,270,0.74,Solar Minimum,271,Random Forest,0.43
+A: Launch at Solar Minimum,270,0.74,Solar Minimum,271,SVM,0.9683333333333334
+A: Launch at Solar Minimum,270,0.74,Solar Minimum,271,Neural Network,0.9616666666666667
+A: Launch at Solar Minimum,300,0.82,Solar Minimum,301,HDC,0.9466666666666667
+A: Launch at Solar Minimum,300,0.82,Solar Minimum,301,Random Forest,0.4425
+A: Launch at Solar Minimum,300,0.82,Solar Minimum,301,SVM,0.9683333333333334
+A: Launch at Solar Minimum,300,0.82,Solar Minimum,301,Neural Network,0.9591666666666666
+A: Launch at Solar Minimum,330,0.9,Solar Minimum,331,HDC,0.9441666666666667
+A: Launch at Solar Minimum,330,0.9,Solar Minimum,331,Random Forest,0.42083333333333334
+A: Launch at Solar Minimum,330,0.9,Solar Minimum,331,SVM,0.97
+A: Launch at Solar Minimum,330,0.9,Solar Minimum,331,Neural Network,0.9458333333333333
+A: Launch at Solar Minimum,360,0.99,Solar Minimum,361,HDC,0.945
+A: Launch at Solar Minimum,360,0.99,Solar Minimum,361,Random Forest,0.4241666666666667
+A: Launch at Solar Minimum,360,0.99,Solar Minimum,361,SVM,0.9683333333333334
+A: Launch at Solar Minimum,360,0.99,Solar Minimum,361,Neural Network,0.9433333333333334
+A: Launch at Solar Minimum,390,1.07,Solar Minimum,391,HDC,0.9458333333333333
+A: Launch at Solar Minimum,390,1.07,Solar Minimum,391,Random Forest,0.41333333333333333
+A: Launch at Solar Minimum,390,1.07,Solar Minimum,391,SVM,0.9641666666666666
+A: Launch at Solar Minimum,390,1.07,Solar Minimum,391,Neural Network,0.9316666666666666
+A: Launch at Solar Minimum,420,1.15,Solar Minimum,421,HDC,0.9458333333333333
+A: Launch at Solar Minimum,420,1.15,Solar Minimum,421,Random Forest,0.425
+A: Launch at Solar Minimum,420,1.15,Solar Minimum,421,SVM,0.9658333333333333
+A: Launch at Solar Minimum,420,1.15,Solar Minimum,421,Neural Network,0.9233333333333333
+A: Launch at Solar Minimum,450,1.23,Solar Minimum,451,HDC,0.945
+A: Launch at Solar Minimum,450,1.23,Solar Minimum,451,Random Forest,0.41
+A: Launch at Solar Minimum,450,1.23,Solar Minimum,451,SVM,0.9641666666666666
+A: Launch at Solar Minimum,450,1.23,Solar Minimum,451,Neural Network,0.9158333333333334
+A: Launch at Solar Minimum,480,1.32,Solar Minimum,481,HDC,0.9416666666666667
+A: Launch at Solar Minimum,480,1.32,Solar Minimum,481,Random Forest,0.4216666666666667
+A: Launch at Solar Minimum,480,1.32,Solar Minimum,481,SVM,0.9541666666666667
+A: Launch at Solar Minimum,480,1.32,Solar Minimum,481,Neural Network,0.8933333333333333
+A: Launch at Solar Minimum,510,1.4,Solar Minimum,511,HDC,0.9416666666666667
+A: Launch at Solar Minimum,510,1.4,Solar Minimum,511,Random Forest,0.42333333333333334
+A: Launch at Solar Minimum,510,1.4,Solar Minimum,511,SVM,0.9391666666666667
+A: Launch at Solar Minimum,510,1.4,Solar Minimum,511,Neural Network,0.8591666666666666
+A: Launch at Solar Minimum,540,1.48,Solar Minimum,541,HDC,0.9416666666666667
+A: Launch at Solar Minimum,540,1.48,Solar Minimum,541,Random Forest,0.41583333333333333
+A: Launch at Solar Minimum,540,1.48,Solar Minimum,541,SVM,0.9266666666666666
+A: Launch at Solar Minimum,540,1.48,Solar Minimum,541,Neural Network,0.845
+A: Launch at Solar Minimum,570,1.56,Solar Minimum,571,HDC,0.9391666666666667
+A: Launch at Solar Minimum,570,1.56,Solar Minimum,571,Random Forest,0.4225
+A: Launch at Solar Minimum,570,1.56,Solar Minimum,571,SVM,0.9258333333333333
+A: Launch at Solar Minimum,570,1.56,Solar Minimum,571,Neural Network,0.8325
+A: Launch at Solar Minimum,600,1.64,Solar Minimum,601,HDC,0.94
+A: Launch at Solar Minimum,600,1.64,Solar Minimum,601,Random Forest,0.425
+A: Launch at Solar Minimum,600,1.64,Solar Minimum,601,SVM,0.9175
+A: Launch at Solar Minimum,600,1.64,Solar Minimum,601,Neural Network,0.8316666666666667
+A: Launch at Solar Minimum,630,1.73,Solar Minimum,631,HDC,0.9375
+A: Launch at Solar Minimum,630,1.73,Solar Minimum,631,Random Forest,0.415
+A: Launch at Solar Minimum,630,1.73,Solar Minimum,631,SVM,0.9233333333333333
+A: Launch at Solar Minimum,630,1.73,Solar Minimum,631,Neural Network,0.8216666666666667
+A: Launch at Solar Minimum,660,1.81,Solar Minimum,661,HDC,0.9391666666666667
+A: Launch at Solar Minimum,660,1.81,Solar Minimum,661,Random Forest,0.4216666666666667
+A: Launch at Solar Minimum,660,1.81,Solar Minimum,661,SVM,0.91
+A: Launch at Solar Minimum,660,1.81,Solar Minimum,661,Neural Network,0.7958333333333333
+A: Launch at Solar Minimum,690,1.89,Solar Minimum,691,HDC,0.9391666666666667
+A: Launch at Solar Minimum,690,1.89,Solar Minimum,691,Random Forest,0.43416666666666665
+A: Launch at Solar Minimum,690,1.89,Solar Minimum,691,SVM,0.905
+A: Launch at Solar Minimum,690,1.89,Solar Minimum,691,Neural Network,0.7925
+A: Launch at Solar Minimum,720,1.97,Solar Minimum,721,HDC,0.94
+A: Launch at Solar Minimum,720,1.97,Solar Minimum,721,Random Forest,0.44416666666666665
+A: Launch at Solar Minimum,720,1.97,Solar Minimum,721,SVM,0.9016666666666666
+A: Launch at Solar Minimum,720,1.97,Solar Minimum,721,Neural Network,0.7716666666666666
+A: Launch at Solar Minimum,750,2.05,Solar Minimum,751,HDC,0.94
+A: Launch at Solar Minimum,750,2.05,Solar Minimum,751,Random Forest,0.44583333333333336
+A: Launch at Solar Minimum,750,2.05,Solar Minimum,751,SVM,0.8825
+A: Launch at Solar Minimum,750,2.05,Solar Minimum,751,Neural Network,0.7575
+A: Launch at Solar Minimum,780,2.14,Solar Minimum,781,HDC,0.9416666666666667
+A: Launch at Solar Minimum,780,2.14,Solar Minimum,781,Random Forest,0.4375
+A: Launch at Solar Minimum,780,2.14,Solar Minimum,781,SVM,0.9066666666666666
+A: Launch at Solar Minimum,780,2.14,Solar Minimum,781,Neural Network,0.7508333333333334
+A: Launch at Solar Minimum,810,2.22,Solar Minimum,811,HDC,0.9408333333333333
+A: Launch at Solar Minimum,810,2.22,Solar Minimum,811,Random Forest,0.4425
+A: Launch at Solar Minimum,810,2.22,Solar Minimum,811,SVM,0.8775
+A: Launch at Solar Minimum,810,2.22,Solar Minimum,811,Neural Network,0.74
+A: Launch at Solar Minimum,840,2.3,Solar Minimum,841,HDC,0.9416666666666667
+A: Launch at Solar Minimum,840,2.3,Solar Minimum,841,Random Forest,0.4483333333333333
+A: Launch at Solar Minimum,840,2.3,Solar Minimum,841,SVM,0.855
+A: Launch at Solar Minimum,840,2.3,Solar Minimum,841,Neural Network,0.7025
+A: Launch at Solar Minimum,870,2.38,Solar Minimum,871,HDC,0.9408333333333333
+A: Launch at Solar Minimum,870,2.38,Solar Minimum,871,Random Forest,0.44916666666666666
+A: Launch at Solar Minimum,870,2.38,Solar Minimum,871,SVM,0.8416666666666667
+A: Launch at Solar Minimum,870,2.38,Solar Minimum,871,Neural Network,0.695
+A: Launch at Solar Minimum,900,2.47,Solar Minimum,901,HDC,0.9391666666666667
+A: Launch at Solar Minimum,900,2.47,Solar Minimum,901,Random Forest,0.46
+A: Launch at Solar Minimum,900,2.47,Solar Minimum,901,SVM,0.8575
+A: Launch at Solar Minimum,900,2.47,Solar Minimum,901,Neural Network,0.6866666666666666
+A: Launch at Solar Minimum,930,2.55,Solar Minimum,931,HDC,0.9408333333333333
+A: Launch at Solar Minimum,930,2.55,Solar Minimum,931,Random Forest,0.4583333333333333
+A: Launch at Solar Minimum,930,2.55,Solar Minimum,931,SVM,0.8483333333333334
+A: Launch at Solar Minimum,930,2.55,Solar Minimum,931,Neural Network,0.6941666666666667
+A: Launch at Solar Minimum,960,2.63,Solar Minimum,961,HDC,0.9416666666666667
+A: Launch at Solar Minimum,960,2.63,Solar Minimum,961,Random Forest,0.4608333333333333
+A: Launch at Solar Minimum,960,2.63,Solar Minimum,961,SVM,0.845
+A: Launch at Solar Minimum,960,2.63,Solar Minimum,961,Neural Network,0.6908333333333333
+A: Launch at Solar Minimum,990,2.71,Solar Minimum,991,HDC,0.9391666666666667
+A: Launch at Solar Minimum,990,2.71,Solar Minimum,991,Random Forest,0.44333333333333336
+A: Launch at Solar Minimum,990,2.71,Solar Minimum,991,SVM,0.825
+A: Launch at Solar Minimum,990,2.71,Solar Minimum,991,Neural Network,0.6666666666666666
+A: Launch at Solar Minimum,1020,2.79,Solar Minimum,1021,HDC,0.94
+A: Launch at Solar Minimum,1020,2.79,Solar Minimum,1021,Random Forest,0.4625
+A: Launch at Solar Minimum,1020,2.79,Solar Minimum,1021,SVM,0.825
+A: Launch at Solar Minimum,1020,2.79,Solar Minimum,1021,Neural Network,0.6541666666666667
+A: Launch at Solar Minimum,1050,2.88,Solar Minimum,1051,HDC,0.9391666666666667
+A: Launch at Solar Minimum,1050,2.88,Solar Minimum,1051,Random Forest,0.4608333333333333
+A: Launch at Solar Minimum,1050,2.88,Solar Minimum,1051,SVM,0.8483333333333334
+A: Launch at Solar Minimum,1050,2.88,Solar Minimum,1051,Neural Network,0.6625
+A: Launch at Solar Minimum,1080,2.96,Solar Minimum,1081,HDC,0.9375
+A: Launch at Solar Minimum,1080,2.96,Solar Minimum,1081,Random Forest,0.46
+A: Launch at Solar Minimum,1080,2.96,Solar Minimum,1081,SVM,0.8075
+A: Launch at Solar Minimum,1080,2.96,Solar Minimum,1081,Neural Network,0.6466666666666666
+A: Launch at Solar Minimum,1110,3.04,Ascending,1143,HDC,0.9383333333333334
+A: Launch at Solar Minimum,1110,3.04,Ascending,1143,Random Forest,0.4633333333333333
+A: Launch at Solar Minimum,1110,3.04,Ascending,1143,SVM,0.7975
+A: Launch at Solar Minimum,1110,3.04,Ascending,1143,Neural Network,0.6208333333333333
+A: Launch at Solar Minimum,1140,3.12,Ascending,1233,HDC,0.9383333333333334
+A: Launch at Solar Minimum,1140,3.12,Ascending,1233,Random Forest,0.4608333333333333
+A: Launch at Solar Minimum,1140,3.12,Ascending,1233,SVM,0.765
+A: Launch at Solar Minimum,1140,3.12,Ascending,1233,Neural Network,0.6108333333333333
+A: Launch at Solar Minimum,1170,3.21,Ascending,1323,HDC,0.9358333333333333
+A: Launch at Solar Minimum,1170,3.21,Ascending,1323,Random Forest,0.46416666666666667
+A: Launch at Solar Minimum,1170,3.21,Ascending,1323,SVM,0.7641666666666667
+A: Launch at Solar Minimum,1170,3.21,Ascending,1323,Neural Network,0.6191666666666666
+A: Launch at Solar Minimum,1200,3.29,Ascending,1413,HDC,0.9325
+A: Launch at Solar Minimum,1200,3.29,Ascending,1413,Random Forest,0.4725
+A: Launch at Solar Minimum,1200,3.29,Ascending,1413,SVM,0.7533333333333333
+A: Launch at Solar Minimum,1200,3.29,Ascending,1413,Neural Network,0.59
+A: Launch at Solar Minimum,1230,3.37,Ascending,1503,HDC,0.9333333333333333
+A: Launch at Solar Minimum,1230,3.37,Ascending,1503,Random Forest,0.4666666666666667
+A: Launch at Solar Minimum,1230,3.37,Ascending,1503,SVM,0.7283333333333334
+A: Launch at Solar Minimum,1230,3.37,Ascending,1503,Neural Network,0.59
+A: Launch at Solar Minimum,1260,3.45,Ascending,1593,HDC,0.9333333333333333
+A: Launch at Solar Minimum,1260,3.45,Ascending,1593,Random Forest,0.4766666666666667
+A: Launch at Solar Minimum,1260,3.45,Ascending,1593,SVM,0.7091666666666666
+A: Launch at Solar Minimum,1260,3.45,Ascending,1593,Neural Network,0.5766666666666667
+A: Launch at Solar Minimum,1290,3.53,Ascending,1683,HDC,0.935
+A: Launch at Solar Minimum,1290,3.53,Ascending,1683,Random Forest,0.47833333333333333
+A: Launch at Solar Minimum,1290,3.53,Ascending,1683,SVM,0.6808333333333333
+A: Launch at Solar Minimum,1290,3.53,Ascending,1683,Neural Network,0.56
+A: Launch at Solar Minimum,1320,3.62,Ascending,1773,HDC,0.9333333333333333
+A: Launch at Solar Minimum,1320,3.62,Ascending,1773,Random Forest,0.4766666666666667
+A: Launch at Solar Minimum,1320,3.62,Ascending,1773,SVM,0.66
+A: Launch at Solar Minimum,1320,3.62,Ascending,1773,Neural Network,0.5608333333333333
+A: Launch at Solar Minimum,1350,3.7,Ascending,1863,HDC,0.9366666666666666
+A: Launch at Solar Minimum,1350,3.7,Ascending,1863,Random Forest,0.47
+A: Launch at Solar Minimum,1350,3.7,Ascending,1863,SVM,0.6275
+A: Launch at Solar Minimum,1350,3.7,Ascending,1863,Neural Network,0.5525
+A: Launch at Solar Minimum,1380,3.78,Ascending,1953,HDC,0.9341666666666667
+A: Launch at Solar Minimum,1380,3.78,Ascending,1953,Random Forest,0.4841666666666667
+A: Launch at Solar Minimum,1380,3.78,Ascending,1953,SVM,0.6433333333333333
+A: Launch at Solar Minimum,1380,3.78,Ascending,1953,Neural Network,0.5475
+A: Launch at Solar Minimum,1410,3.86,Ascending,2043,HDC,0.9325
+A: Launch at Solar Minimum,1410,3.86,Ascending,2043,Random Forest,0.48333333333333334
+A: Launch at Solar Minimum,1410,3.86,Ascending,2043,SVM,0.6116666666666667
+A: Launch at Solar Minimum,1410,3.86,Ascending,2043,Neural Network,0.5483333333333333
+A: Launch at Solar Minimum,1440,3.95,Ascending,2133,HDC,0.9325
+A: Launch at Solar Minimum,1440,3.95,Ascending,2133,Random Forest,0.48
+A: Launch at Solar Minimum,1440,3.95,Ascending,2133,SVM,0.5741666666666667
+A: Launch at Solar Minimum,1440,3.95,Ascending,2133,Neural Network,0.5475
+A: Launch at Solar Minimum,1470,4.03,Ascending,2223,HDC,0.9316666666666666
+A: Launch at Solar Minimum,1470,4.03,Ascending,2223,Random Forest,0.4816666666666667
+A: Launch at Solar Minimum,1470,4.03,Ascending,2223,SVM,0.5741666666666667
+A: Launch at Solar Minimum,1470,4.03,Ascending,2223,Neural Network,0.5466666666666666
+A: Launch at Solar Minimum,1500,4.11,Ascending,2313,HDC,0.9283333333333333
+A: Launch at Solar Minimum,1500,4.11,Ascending,2313,Random Forest,0.4866666666666667
+A: Launch at Solar Minimum,1500,4.11,Ascending,2313,SVM,0.5433333333333333
+A: Launch at Solar Minimum,1500,4.11,Ascending,2313,Neural Network,0.5433333333333333
+A: Launch at Solar Minimum,1530,4.19,Ascending,2403,HDC,0.93
+A: Launch at Solar Minimum,1530,4.19,Ascending,2403,Random Forest,0.4925
+A: Launch at Solar Minimum,1530,4.19,Ascending,2403,SVM,0.5458333333333333
+A: Launch at Solar Minimum,1530,4.19,Ascending,2403,Neural Network,0.5508333333333333
+A: Launch at Solar Minimum,1560,4.27,Ascending,2493,HDC,0.9308333333333333
+A: Launch at Solar Minimum,1560,4.27,Ascending,2493,Random Forest,0.49
+A: Launch at Solar Minimum,1560,4.27,Ascending,2493,SVM,0.5208333333333334
+A: Launch at Solar Minimum,1560,4.27,Ascending,2493,Neural Network,0.5391666666666667
+A: Launch at Solar Minimum,1590,4.36,Ascending,2583,HDC,0.9316666666666666
+A: Launch at Solar Minimum,1590,4.36,Ascending,2583,Random Forest,0.49
+A: Launch at Solar Minimum,1590,4.36,Ascending,2583,SVM,0.5116666666666667
+A: Launch at Solar Minimum,1590,4.36,Ascending,2583,Neural Network,0.5316666666666666
+A: Launch at Solar Minimum,1620,4.44,Ascending,2673,HDC,0.9325
+A: Launch at Solar Minimum,1620,4.44,Ascending,2673,Random Forest,0.4875
+A: Launch at Solar Minimum,1620,4.44,Ascending,2673,SVM,0.5075
+A: Launch at Solar Minimum,1620,4.44,Ascending,2673,Neural Network,0.5291666666666667
+A: Launch at Solar Minimum,1650,4.52,Ascending,2763,HDC,0.9266666666666666
+A: Launch at Solar Minimum,1650,4.52,Ascending,2763,Random Forest,0.485
+A: Launch at Solar Minimum,1650,4.52,Ascending,2763,SVM,0.505
+A: Launch at Solar Minimum,1650,4.52,Ascending,2763,Neural Network,0.5266666666666666
+A: Launch at Solar Minimum,1680,4.6,Ascending,2853,HDC,0.93
+A: Launch at Solar Minimum,1680,4.6,Ascending,2853,Random Forest,0.4875
+A: Launch at Solar Minimum,1680,4.6,Ascending,2853,SVM,0.5016666666666667
+A: Launch at Solar Minimum,1680,4.6,Ascending,2853,Neural Network,0.5233333333333333
+A: Launch at Solar Minimum,1710,4.68,Ascending,2943,HDC,0.9291666666666667
+A: Launch at Solar Minimum,1710,4.68,Ascending,2943,Random Forest,0.4891666666666667
+A: Launch at Solar Minimum,1710,4.68,Ascending,2943,SVM,0.5
+A: Launch at Solar Minimum,1710,4.68,Ascending,2943,Neural Network,0.53
+A: Launch at Solar Minimum,1740,4.77,Ascending,3033,HDC,0.9266666666666666
+A: Launch at Solar Minimum,1740,4.77,Ascending,3033,Random Forest,0.48833333333333334
+A: Launch at Solar Minimum,1740,4.77,Ascending,3033,SVM,0.5008333333333334
+A: Launch at Solar Minimum,1740,4.77,Ascending,3033,Neural Network,0.5316666666666666
+A: Launch at Solar Minimum,1770,4.85,Ascending,3123,HDC,0.9283333333333333
+A: Launch at Solar Minimum,1770,4.85,Ascending,3123,Random Forest,0.495
+A: Launch at Solar Minimum,1770,4.85,Ascending,3123,SVM,0.5008333333333334
+A: Launch at Solar Minimum,1770,4.85,Ascending,3123,Neural Network,0.5208333333333334
+A: Launch at Solar Minimum,1800,4.93,Ascending,3213,HDC,0.9291666666666667
+A: Launch at Solar Minimum,1800,4.93,Ascending,3213,Random Forest,0.4841666666666667
+A: Launch at Solar Minimum,1800,4.93,Ascending,3213,SVM,0.5
+A: Launch at Solar Minimum,1800,4.93,Ascending,3213,Neural Network,0.5216666666666666
+A: Launch at Solar Minimum,1830,5.01,Solar Maximum,3315,HDC,0.9275
+A: Launch at Solar Minimum,1830,5.01,Solar Maximum,3315,Random Forest,0.49166666666666664
+A: Launch at Solar Minimum,1830,5.01,Solar Maximum,3315,SVM,0.5
+A: Launch at Solar Minimum,1830,5.01,Solar Maximum,3315,Neural Network,0.5225
+A: Launch at Solar Minimum,1860,5.1,Solar Maximum,3465,HDC,0.9283333333333333
+A: Launch at Solar Minimum,1860,5.1,Solar Maximum,3465,Random Forest,0.49083333333333334
+A: Launch at Solar Minimum,1860,5.1,Solar Maximum,3465,SVM,0.5
+A: Launch at Solar Minimum,1860,5.1,Solar Maximum,3465,Neural Network,0.5183333333333333
+A: Launch at Solar Minimum,1890,5.18,Solar Maximum,3615,HDC,0.9291666666666667
+A: Launch at Solar Minimum,1890,5.18,Solar Maximum,3615,Random Forest,0.495
+A: Launch at Solar Minimum,1890,5.18,Solar Maximum,3615,SVM,0.5
+A: Launch at Solar Minimum,1890,5.18,Solar Maximum,3615,Neural Network,0.5183333333333333
+A: Launch at Solar Minimum,1920,5.26,Solar Maximum,3765,HDC,0.9275
+A: Launch at Solar Minimum,1920,5.26,Solar Maximum,3765,Random Forest,0.49166666666666664
+A: Launch at Solar Minimum,1920,5.26,Solar Maximum,3765,SVM,0.5
+A: Launch at Solar Minimum,1920,5.26,Solar Maximum,3765,Neural Network,0.5175
+A: Launch at Solar Minimum,1950,5.34,Solar Maximum,3915,HDC,0.9258333333333333
+A: Launch at Solar Minimum,1950,5.34,Solar Maximum,3915,Random Forest,0.4891666666666667
+A: Launch at Solar Minimum,1950,5.34,Solar Maximum,3915,SVM,0.5
+A: Launch at Solar Minimum,1950,5.34,Solar Maximum,3915,Neural Network,0.5208333333333334
+A: Launch at Solar Minimum,1980,5.42,Solar Maximum,4065,HDC,0.925
+A: Launch at Solar Minimum,1980,5.42,Solar Maximum,4065,Random Forest,0.49833333333333335
+A: Launch at Solar Minimum,1980,5.42,Solar Maximum,4065,SVM,0.5
+A: Launch at Solar Minimum,1980,5.42,Solar Maximum,4065,Neural Network,0.5108333333333334
+A: Launch at Solar Minimum,2010,5.51,Solar Maximum,4215,HDC,0.9258333333333333
+A: Launch at Solar Minimum,2010,5.51,Solar Maximum,4215,Random Forest,0.4841666666666667
+A: Launch at Solar Minimum,2010,5.51,Solar Maximum,4215,SVM,0.5
+A: Launch at Solar Minimum,2010,5.51,Solar Maximum,4215,Neural Network,0.515
+A: Launch at Solar Minimum,2040,5.59,Solar Maximum,4365,HDC,0.9225
+A: Launch at Solar Minimum,2040,5.59,Solar Maximum,4365,Random Forest,0.4841666666666667
+A: Launch at Solar Minimum,2040,5.59,Solar Maximum,4365,SVM,0.5
+A: Launch at Solar Minimum,2040,5.59,Solar Maximum,4365,Neural Network,0.5208333333333334
+A: Launch at Solar Minimum,2070,5.67,Solar Maximum,4515,HDC,0.9216666666666666
+A: Launch at Solar Minimum,2070,5.67,Solar Maximum,4515,Random Forest,0.49666666666666665
+A: Launch at Solar Minimum,2070,5.67,Solar Maximum,4515,SVM,0.5
+A: Launch at Solar Minimum,2070,5.67,Solar Maximum,4515,Neural Network,0.5158333333333334
+A: Launch at Solar Minimum,2100,5.75,Solar Maximum,4665,HDC,0.925
+A: Launch at Solar Minimum,2100,5.75,Solar Maximum,4665,Random Forest,0.49083333333333334
+A: Launch at Solar Minimum,2100,5.75,Solar Maximum,4665,SVM,0.5
+A: Launch at Solar Minimum,2100,5.75,Solar Maximum,4665,Neural Network,0.5141666666666667
+A: Launch at Solar Minimum,2130,5.84,Solar Maximum,4815,HDC,0.9225
+A: Launch at Solar Minimum,2130,5.84,Solar Maximum,4815,Random Forest,0.49833333333333335
+A: Launch at Solar Minimum,2130,5.84,Solar Maximum,4815,SVM,0.5
+A: Launch at Solar Minimum,2130,5.84,Solar Maximum,4815,Neural Network,0.5175
+A: Launch at Solar Minimum,2160,5.92,Solar Maximum,4965,HDC,0.9208333333333333
+A: Launch at Solar Minimum,2160,5.92,Solar Maximum,4965,Random Forest,0.49166666666666664
+A: Launch at Solar Minimum,2160,5.92,Solar Maximum,4965,SVM,0.5
+A: Launch at Solar Minimum,2160,5.92,Solar Maximum,4965,Neural Network,0.505
+A: Launch at Solar Minimum,2190,6.0,Solar Maximum,5115,HDC,0.9208333333333333
+A: Launch at Solar Minimum,2190,6.0,Solar Maximum,5115,Random Forest,0.495
+A: Launch at Solar Minimum,2190,6.0,Solar Maximum,5115,SVM,0.5
+A: Launch at Solar Minimum,2190,6.0,Solar Maximum,5115,Neural Network,0.5141666666666667
+A: Launch at Solar Minimum,2220,6.08,Solar Maximum,5265,HDC,0.9066666666666666
+A: Launch at Solar Minimum,2220,6.08,Solar Maximum,5265,Random Forest,0.485
+A: Launch at Solar Minimum,2220,6.08,Solar Maximum,5265,SVM,0.5
+A: Launch at Solar Minimum,2220,6.08,Solar Maximum,5265,Neural Network,0.5141666666666667
+A: Launch at Solar Minimum,2250,6.16,Solar Maximum,5415,HDC,0.9175
+A: Launch at Solar Minimum,2250,6.16,Solar Maximum,5415,Random Forest,0.49416666666666664
+A: Launch at Solar Minimum,2250,6.16,Solar Maximum,5415,SVM,0.5
+A: Launch at Solar Minimum,2250,6.16,Solar Maximum,5415,Neural Network,0.5125
+A: Launch at Solar Minimum,2280,6.25,Solar Maximum,5565,HDC,0.9191666666666667
+A: Launch at Solar Minimum,2280,6.25,Solar Maximum,5565,Random Forest,0.4891666666666667
+A: Launch at Solar Minimum,2280,6.25,Solar Maximum,5565,SVM,0.5
+A: Launch at Solar Minimum,2280,6.25,Solar Maximum,5565,Neural Network,0.5025
+A: Launch at Solar Minimum,2310,6.33,Solar Maximum,5715,HDC,0.9125
+A: Launch at Solar Minimum,2310,6.33,Solar Maximum,5715,Random Forest,0.49416666666666664
+A: Launch at Solar Minimum,2310,6.33,Solar Maximum,5715,SVM,0.5
+A: Launch at Solar Minimum,2310,6.33,Solar Maximum,5715,Neural Network,0.51
+A: Launch at Solar Minimum,2340,6.41,Solar Maximum,5865,HDC,0.9008333333333334
+A: Launch at Solar Minimum,2340,6.41,Solar Maximum,5865,Random Forest,0.49166666666666664
+A: Launch at Solar Minimum,2340,6.41,Solar Maximum,5865,SVM,0.5
+A: Launch at Solar Minimum,2340,6.41,Solar Maximum,5865,Neural Network,0.5108333333333334
+A: Launch at Solar Minimum,2370,6.49,Solar Maximum,6015,HDC,0.8925
+A: Launch at Solar Minimum,2370,6.49,Solar Maximum,6015,Random Forest,0.4975
+A: Launch at Solar Minimum,2370,6.49,Solar Maximum,6015,SVM,0.5
+A: Launch at Solar Minimum,2370,6.49,Solar Maximum,6015,Neural Network,0.495
+A: Launch at Solar Minimum,2400,6.58,Solar Maximum,6165,HDC,0.8883333333333333
+A: Launch at Solar Minimum,2400,6.58,Solar Maximum,6165,Random Forest,0.4925
+A: Launch at Solar Minimum,2400,6.58,Solar Maximum,6165,SVM,0.5
+A: Launch at Solar Minimum,2400,6.58,Solar Maximum,6165,Neural Network,0.5033333333333333
+A: Launch at Solar Minimum,2430,6.66,Solar Maximum,6315,HDC,0.8866666666666667
+A: Launch at Solar Minimum,2430,6.66,Solar Maximum,6315,Random Forest,0.49583333333333335
+A: Launch at Solar Minimum,2430,6.66,Solar Maximum,6315,SVM,0.5
+A: Launch at Solar Minimum,2430,6.66,Solar Maximum,6315,Neural Network,0.5125
+A: Launch at Solar Minimum,2460,6.74,Solar Maximum,6465,HDC,0.8841666666666667
+A: Launch at Solar Minimum,2460,6.74,Solar Maximum,6465,Random Forest,0.49583333333333335
+A: Launch at Solar Minimum,2460,6.74,Solar Maximum,6465,SVM,0.5
+A: Launch at Solar Minimum,2460,6.74,Solar Maximum,6465,Neural Network,0.5133333333333333
+A: Launch at Solar Minimum,2490,6.82,Solar Maximum,6615,HDC,0.8675
+A: Launch at Solar Minimum,2490,6.82,Solar Maximum,6615,Random Forest,0.49166666666666664
+A: Launch at Solar Minimum,2490,6.82,Solar Maximum,6615,SVM,0.5
+A: Launch at Solar Minimum,2490,6.82,Solar Maximum,6615,Neural Network,0.5083333333333333
+A: Launch at Solar Minimum,2520,6.9,Solar Maximum,6765,HDC,0.8616666666666667
+A: Launch at Solar Minimum,2520,6.9,Solar Maximum,6765,Random Forest,0.4925
+A: Launch at Solar Minimum,2520,6.9,Solar Maximum,6765,SVM,0.5
+A: Launch at Solar Minimum,2520,6.9,Solar Maximum,6765,Neural Network,0.5091666666666667
+A: Launch at Solar Minimum,2550,6.99,Solar Maximum,6915,HDC,0.8725
+A: Launch at Solar Minimum,2550,6.99,Solar Maximum,6915,Random Forest,0.49666666666666665
+A: Launch at Solar Minimum,2550,6.99,Solar Maximum,6915,SVM,0.5
+A: Launch at Solar Minimum,2550,6.99,Solar Maximum,6915,Neural Network,0.5058333333333334
+A: Launch at Solar Minimum,2580,7.07,Descending,6987,HDC,0.8708333333333333
+A: Launch at Solar Minimum,2580,7.07,Descending,6987,Random Forest,0.4975
+A: Launch at Solar Minimum,2580,7.07,Descending,6987,SVM,0.5
+A: Launch at Solar Minimum,2580,7.07,Descending,6987,Neural Network,0.5125
+A: Launch at Solar Minimum,2610,7.15,Descending,7047,HDC,0.8675
+A: Launch at Solar Minimum,2610,7.15,Descending,7047,Random Forest,0.49666666666666665
+A: Launch at Solar Minimum,2610,7.15,Descending,7047,SVM,0.5
+A: Launch at Solar Minimum,2610,7.15,Descending,7047,Neural Network,0.5083333333333333
+A: Launch at Solar Minimum,2640,7.23,Descending,7107,HDC,0.8616666666666667
+A: Launch at Solar Minimum,2640,7.23,Descending,7107,Random Forest,0.495
+A: Launch at Solar Minimum,2640,7.23,Descending,7107,SVM,0.5
+A: Launch at Solar Minimum,2640,7.23,Descending,7107,Neural Network,0.5033333333333333
+A: Launch at Solar Minimum,2670,7.32,Descending,7167,HDC,0.8616666666666667
+A: Launch at Solar Minimum,2670,7.32,Descending,7167,Random Forest,0.4975
+A: Launch at Solar Minimum,2670,7.32,Descending,7167,SVM,0.5
+A: Launch at Solar Minimum,2670,7.32,Descending,7167,Neural Network,0.5133333333333333
+A: Launch at Solar Minimum,2700,7.4,Descending,7227,HDC,0.8516666666666667
+A: Launch at Solar Minimum,2700,7.4,Descending,7227,Random Forest,0.5
+A: Launch at Solar Minimum,2700,7.4,Descending,7227,SVM,0.5
+A: Launch at Solar Minimum,2700,7.4,Descending,7227,Neural Network,0.5116666666666667
+A: Launch at Solar Minimum,2730,7.48,Descending,7287,HDC,0.8475
+A: Launch at Solar Minimum,2730,7.48,Descending,7287,Random Forest,0.49666666666666665
+A: Launch at Solar Minimum,2730,7.48,Descending,7287,SVM,0.5
+A: Launch at Solar Minimum,2730,7.48,Descending,7287,Neural Network,0.51
+A: Launch at Solar Minimum,2760,7.56,Descending,7347,HDC,0.8491666666666666
+A: Launch at Solar Minimum,2760,7.56,Descending,7347,Random Forest,0.495
+A: Launch at Solar Minimum,2760,7.56,Descending,7347,SVM,0.5
+A: Launch at Solar Minimum,2760,7.56,Descending,7347,Neural Network,0.5083333333333333
+A: Launch at Solar Minimum,2790,7.64,Descending,7407,HDC,0.8508333333333333
+A: Launch at Solar Minimum,2790,7.64,Descending,7407,Random Forest,0.4975
+A: Launch at Solar Minimum,2790,7.64,Descending,7407,SVM,0.5
+A: Launch at Solar Minimum,2790,7.64,Descending,7407,Neural Network,0.5116666666666667
+A: Launch at Solar Minimum,2820,7.73,Descending,7467,HDC,0.8483333333333334
+A: Launch at Solar Minimum,2820,7.73,Descending,7467,Random Forest,0.4925
+A: Launch at Solar Minimum,2820,7.73,Descending,7467,SVM,0.5
+A: Launch at Solar Minimum,2820,7.73,Descending,7467,Neural Network,0.51
+A: Launch at Solar Minimum,2850,7.81,Descending,7527,HDC,0.8433333333333334
+A: Launch at Solar Minimum,2850,7.81,Descending,7527,Random Forest,0.49833333333333335
+A: Launch at Solar Minimum,2850,7.81,Descending,7527,SVM,0.5
+A: Launch at Solar Minimum,2850,7.81,Descending,7527,Neural Network,0.5083333333333333
+A: Launch at Solar Minimum,2880,7.89,Descending,7587,HDC,0.8441666666666666
+A: Launch at Solar Minimum,2880,7.89,Descending,7587,Random Forest,0.49416666666666664
+A: Launch at Solar Minimum,2880,7.89,Descending,7587,SVM,0.5
+A: Launch at Solar Minimum,2880,7.89,Descending,7587,Neural Network,0.5083333333333333
+A: Launch at Solar Minimum,2910,7.97,Descending,7647,HDC,0.8366666666666667
+A: Launch at Solar Minimum,2910,7.97,Descending,7647,Random Forest,0.49
+A: Launch at Solar Minimum,2910,7.97,Descending,7647,SVM,0.5
+A: Launch at Solar Minimum,2910,7.97,Descending,7647,Neural Network,0.5166666666666667
+A: Launch at Solar Minimum,2940,8.05,Descending,7707,HDC,0.8466666666666667
+A: Launch at Solar Minimum,2940,8.05,Descending,7707,Random Forest,0.4866666666666667
+A: Launch at Solar Minimum,2940,8.05,Descending,7707,SVM,0.5
+A: Launch at Solar Minimum,2940,8.05,Descending,7707,Neural Network,0.5125
+A: Launch at Solar Minimum,2970,8.14,Descending,7767,HDC,0.8416666666666667
+A: Launch at Solar Minimum,2970,8.14,Descending,7767,Random Forest,0.49666666666666665
+A: Launch at Solar Minimum,2970,8.14,Descending,7767,SVM,0.5
+A: Launch at Solar Minimum,2970,8.14,Descending,7767,Neural Network,0.5091666666666667
+A: Launch at Solar Minimum,3000,8.22,Descending,7827,HDC,0.8433333333333334
+A: Launch at Solar Minimum,3000,8.22,Descending,7827,Random Forest,0.49666666666666665
+A: Launch at Solar Minimum,3000,8.22,Descending,7827,SVM,0.5
+A: Launch at Solar Minimum,3000,8.22,Descending,7827,Neural Network,0.5116666666666667
+A: Launch at Solar Minimum,3030,8.3,Descending,7887,HDC,0.8383333333333334
+A: Launch at Solar Minimum,3030,8.3,Descending,7887,Random Forest,0.49416666666666664
+A: Launch at Solar Minimum,3030,8.3,Descending,7887,SVM,0.5
+A: Launch at Solar Minimum,3030,8.3,Descending,7887,Neural Network,0.5116666666666667
+A: Launch at Solar Minimum,3060,8.38,Descending,7947,HDC,0.8325
+A: Launch at Solar Minimum,3060,8.38,Descending,7947,Random Forest,0.49666666666666665
+A: Launch at Solar Minimum,3060,8.38,Descending,7947,SVM,0.5
+A: Launch at Solar Minimum,3060,8.38,Descending,7947,Neural Network,0.505
+A: Launch at Solar Minimum,3090,8.47,Descending,8007,HDC,0.8341666666666666
+A: Launch at Solar Minimum,3090,8.47,Descending,8007,Random Forest,0.49083333333333334
+A: Launch at Solar Minimum,3090,8.47,Descending,8007,SVM,0.5
+A: Launch at Solar Minimum,3090,8.47,Descending,8007,Neural Network,0.5058333333333334
+A: Launch at Solar Minimum,3120,8.55,Descending,8067,HDC,0.8375
+A: Launch at Solar Minimum,3120,8.55,Descending,8067,Random Forest,0.49416666666666664
+A: Launch at Solar Minimum,3120,8.55,Descending,8067,SVM,0.5
+A: Launch at Solar Minimum,3120,8.55,Descending,8067,Neural Network,0.5091666666666667
+A: Launch at Solar Minimum,3150,8.63,Descending,8127,HDC,0.8433333333333334
+A: Launch at Solar Minimum,3150,8.63,Descending,8127,Random Forest,0.49083333333333334
+A: Launch at Solar Minimum,3150,8.63,Descending,8127,SVM,0.5
+A: Launch at Solar Minimum,3150,8.63,Descending,8127,Neural Network,0.5066666666666667
+A: Launch at Solar Minimum,3180,8.71,Descending,8187,HDC,0.8383333333333334
+A: Launch at Solar Minimum,3180,8.71,Descending,8187,Random Forest,0.49666666666666665
+A: Launch at Solar Minimum,3180,8.71,Descending,8187,SVM,0.5
+A: Launch at Solar Minimum,3180,8.71,Descending,8187,Neural Network,0.505
+A: Launch at Solar Minimum,3210,8.79,Descending,8247,HDC,0.84
+A: Launch at Solar Minimum,3210,8.79,Descending,8247,Random Forest,0.49666666666666665
+A: Launch at Solar Minimum,3210,8.79,Descending,8247,SVM,0.5
+A: Launch at Solar Minimum,3210,8.79,Descending,8247,Neural Network,0.5075
+A: Launch at Solar Minimum,3240,8.88,Descending,8307,HDC,0.8375
+A: Launch at Solar Minimum,3240,8.88,Descending,8307,Random Forest,0.49416666666666664
+A: Launch at Solar Minimum,3240,8.88,Descending,8307,SVM,0.5
+A: Launch at Solar Minimum,3240,8.88,Descending,8307,Neural Network,0.5075
+A: Launch at Solar Minimum,3270,8.96,Descending,8367,HDC,0.8341666666666666
+A: Launch at Solar Minimum,3270,8.96,Descending,8367,Random Forest,0.49166666666666664
+A: Launch at Solar Minimum,3270,8.96,Descending,8367,SVM,0.5
+A: Launch at Solar Minimum,3270,8.96,Descending,8367,Neural Network,0.5075
+A: Launch at Solar Minimum,3300,9.04,Descending,8427,HDC,0.83
+A: Launch at Solar Minimum,3300,9.04,Descending,8427,Random Forest,0.495
+A: Launch at Solar Minimum,3300,9.04,Descending,8427,SVM,0.5
+A: Launch at Solar Minimum,3300,9.04,Descending,8427,Neural Network,0.5091666666666667
+A: Launch at Solar Minimum,3330,9.12,Descending,8487,HDC,0.8308333333333333
+A: Launch at Solar Minimum,3330,9.12,Descending,8487,Random Forest,0.49916666666666665
+A: Launch at Solar Minimum,3330,9.12,Descending,8487,SVM,0.5
+A: Launch at Solar Minimum,3330,9.12,Descending,8487,Neural Network,0.5166666666666667
+A: Launch at Solar Minimum,3360,9.21,Descending,8547,HDC,0.8333333333333334
+A: Launch at Solar Minimum,3360,9.21,Descending,8547,Random Forest,0.49583333333333335
+A: Launch at Solar Minimum,3360,9.21,Descending,8547,SVM,0.5
+A: Launch at Solar Minimum,3360,9.21,Descending,8547,Neural Network,0.5083333333333333
+A: Launch at Solar Minimum,3390,9.29,Descending,8607,HDC,0.8366666666666667
+A: Launch at Solar Minimum,3390,9.29,Descending,8607,Random Forest,0.49916666666666665
+A: Launch at Solar Minimum,3390,9.29,Descending,8607,SVM,0.5
+A: Launch at Solar Minimum,3390,9.29,Descending,8607,Neural Network,0.5108333333333334
+A: Launch at Solar Minimum,3420,9.37,Descending,8667,HDC,0.8366666666666667
+A: Launch at Solar Minimum,3420,9.37,Descending,8667,Random Forest,0.49916666666666665
+A: Launch at Solar Minimum,3420,9.37,Descending,8667,SVM,0.5
+A: Launch at Solar Minimum,3420,9.37,Descending,8667,Neural Network,0.5083333333333333
+A: Launch at Solar Minimum,3450,9.45,Descending,8727,HDC,0.8383333333333334
+A: Launch at Solar Minimum,3450,9.45,Descending,8727,Random Forest,0.49666666666666665
+A: Launch at Solar Minimum,3450,9.45,Descending,8727,SVM,0.5
+A: Launch at Solar Minimum,3450,9.45,Descending,8727,Neural Network,0.5133333333333333
+A: Launch at Solar Minimum,3480,9.53,Descending,8787,HDC,0.8308333333333333
+A: Launch at Solar Minimum,3480,9.53,Descending,8787,Random Forest,0.49333333333333335
+A: Launch at Solar Minimum,3480,9.53,Descending,8787,SVM,0.5
+A: Launch at Solar Minimum,3480,9.53,Descending,8787,Neural Network,0.5058333333333334
+A: Launch at Solar Minimum,3510,9.62,Descending,8847,HDC,0.8266666666666667
+A: Launch at Solar Minimum,3510,9.62,Descending,8847,Random Forest,0.48583333333333334
+A: Launch at Solar Minimum,3510,9.62,Descending,8847,SVM,0.5
+A: Launch at Solar Minimum,3510,9.62,Descending,8847,Neural Network,0.5008333333333334
+A: Launch at Solar Minimum,3540,9.7,Descending,8907,HDC,0.8225
+A: Launch at Solar Minimum,3540,9.7,Descending,8907,Random Forest,0.49583333333333335
+A: Launch at Solar Minimum,3540,9.7,Descending,8907,SVM,0.5
+A: Launch at Solar Minimum,3540,9.7,Descending,8907,Neural Network,0.505
+A: Launch at Solar Minimum,3570,9.78,Descending,8967,HDC,0.8233333333333334
+A: Launch at Solar Minimum,3570,9.78,Descending,8967,Random Forest,0.49916666666666665
+A: Launch at Solar Minimum,3570,9.78,Descending,8967,SVM,0.5
+A: Launch at Solar Minimum,3570,9.78,Descending,8967,Neural Network,0.5125
+A: Launch at Solar Minimum,3600,9.86,Descending,9027,HDC,0.815
+A: Launch at Solar Minimum,3600,9.86,Descending,9027,Random Forest,0.5066666666666667
+A: Launch at Solar Minimum,3600,9.86,Descending,9027,SVM,0.5
+A: Launch at Solar Minimum,3600,9.86,Descending,9027,Neural Network,0.5108333333333334
+A: Launch at Solar Minimum,3630,9.95,Descending,9087,HDC,0.8108333333333333
+A: Launch at Solar Minimum,3630,9.95,Descending,9087,Random Forest,0.4925
+A: Launch at Solar Minimum,3630,9.95,Descending,9087,SVM,0.5
+A: Launch at Solar Minimum,3630,9.95,Descending,9087,Neural Network,0.5091666666666667
+A: Launch at Solar Minimum,3649,10.0,Descending,9125,HDC,0.8133333333333334
+A: Launch at Solar Minimum,3649,10.0,Descending,9125,Random Forest,0.49916666666666665
+A: Launch at Solar Minimum,3649,10.0,Descending,9125,SVM,0.5
+A: Launch at Solar Minimum,3649,10.0,Descending,9125,Neural Network,0.5033333333333333
+B: Launch at Solar Maximum,0,0.0,Solar Maximum,5,HDC,0.9441666666666667
+B: Launch at Solar Maximum,0,0.0,Solar Maximum,5,Random Forest,0.9783333333333334
+B: Launch at Solar Maximum,0,0.0,Solar Maximum,5,SVM,0.9683333333333334
+B: Launch at Solar Maximum,0,0.0,Solar Maximum,5,Neural Network,0.97
+B: Launch at Solar Maximum,30,0.08,Solar Maximum,155,HDC,0.9433333333333334
+B: Launch at Solar Maximum,30,0.08,Solar Maximum,155,Random Forest,0.51
+B: Launch at Solar Maximum,30,0.08,Solar Maximum,155,SVM,0.9683333333333334
+B: Launch at Solar Maximum,30,0.08,Solar Maximum,155,Neural Network,0.9708333333333333
+B: Launch at Solar Maximum,60,0.16,Solar Maximum,305,HDC,0.9425
+B: Launch at Solar Maximum,60,0.16,Solar Maximum,305,Random Forest,0.4241666666666667
+B: Launch at Solar Maximum,60,0.16,Solar Maximum,305,SVM,0.9691666666666666
+B: Launch at Solar Maximum,60,0.16,Solar Maximum,305,Neural Network,0.9616666666666667
+B: Launch at Solar Maximum,90,0.25,Solar Maximum,455,HDC,0.9433333333333334
+B: Launch at Solar Maximum,90,0.25,Solar Maximum,455,Random Forest,0.4116666666666667
+B: Launch at Solar Maximum,90,0.25,Solar Maximum,455,SVM,0.9508333333333333
+B: Launch at Solar Maximum,90,0.25,Solar Maximum,455,Neural Network,0.8875
+B: Launch at Solar Maximum,120,0.33,Solar Maximum,605,HDC,0.9408333333333333
+B: Launch at Solar Maximum,120,0.33,Solar Maximum,605,Random Forest,0.44583333333333336
+B: Launch at Solar Maximum,120,0.33,Solar Maximum,605,SVM,0.9358333333333333
+B: Launch at Solar Maximum,120,0.33,Solar Maximum,605,Neural Network,0.825
+B: Launch at Solar Maximum,150,0.41,Solar Maximum,755,HDC,0.9408333333333333
+B: Launch at Solar Maximum,150,0.41,Solar Maximum,755,Random Forest,0.43916666666666665
+B: Launch at Solar Maximum,150,0.41,Solar Maximum,755,SVM,0.8833333333333333
+B: Launch at Solar Maximum,150,0.41,Solar Maximum,755,Neural Network,0.7425
+B: Launch at Solar Maximum,180,0.49,Solar Maximum,905,HDC,0.9408333333333333
+B: Launch at Solar Maximum,180,0.49,Solar Maximum,905,Random Forest,0.4483333333333333
+B: Launch at Solar Maximum,180,0.49,Solar Maximum,905,SVM,0.855
+B: Launch at Solar Maximum,180,0.49,Solar Maximum,905,Neural Network,0.7025
+B: Launch at Solar Maximum,210,0.58,Solar Maximum,1055,HDC,0.9366666666666666
+B: Launch at Solar Maximum,210,0.58,Solar Maximum,1055,Random Forest,0.45166666666666666
+B: Launch at Solar Maximum,210,0.58,Solar Maximum,1055,SVM,0.8083333333333333
+B: Launch at Solar Maximum,210,0.58,Solar Maximum,1055,Neural Network,0.6608333333333334
+B: Launch at Solar Maximum,240,0.66,Solar Maximum,1205,HDC,0.9366666666666666
+B: Launch at Solar Maximum,240,0.66,Solar Maximum,1205,Random Forest,0.4683333333333333
+B: Launch at Solar Maximum,240,0.66,Solar Maximum,1205,SVM,0.7816666666666666
+B: Launch at Solar Maximum,240,0.66,Solar Maximum,1205,Neural Network,0.6358333333333334
+B: Launch at Solar Maximum,270,0.74,Solar Maximum,1355,HDC,0.9366666666666666
+B: Launch at Solar Maximum,270,0.74,Solar Maximum,1355,Random Forest,0.47333333333333333
+B: Launch at Solar Maximum,270,0.74,Solar Maximum,1355,SVM,0.735
+B: Launch at Solar Maximum,270,0.74,Solar Maximum,1355,Neural Network,0.5833333333333334
+B: Launch at Solar Maximum,300,0.82,Solar Maximum,1505,HDC,0.9366666666666666
+B: Launch at Solar Maximum,300,0.82,Solar Maximum,1505,Random Forest,0.47
+B: Launch at Solar Maximum,300,0.82,Solar Maximum,1505,SVM,0.7275
+B: Launch at Solar Maximum,300,0.82,Solar Maximum,1505,Neural Network,0.595
+B: Launch at Solar Maximum,330,0.9,Solar Maximum,1655,HDC,0.9375
+B: Launch at Solar Maximum,330,0.9,Solar Maximum,1655,Random Forest,0.4716666666666667
+B: Launch at Solar Maximum,330,0.9,Solar Maximum,1655,SVM,0.67
+B: Launch at Solar Maximum,330,0.9,Solar Maximum,1655,Neural Network,0.5633333333333334
+B: Launch at Solar Maximum,360,0.99,Solar Maximum,1805,HDC,0.9341666666666667
+B: Launch at Solar Maximum,360,0.99,Solar Maximum,1805,Random Forest,0.4825
+B: Launch at Solar Maximum,360,0.99,Solar Maximum,1805,SVM,0.6575
+B: Launch at Solar Maximum,360,0.99,Solar Maximum,1805,Neural Network,0.555
+B: Launch at Solar Maximum,390,1.07,Solar Maximum,1955,HDC,0.9333333333333333
+B: Launch at Solar Maximum,390,1.07,Solar Maximum,1955,Random Forest,0.4891666666666667
+B: Launch at Solar Maximum,390,1.07,Solar Maximum,1955,SVM,0.6308333333333334
+B: Launch at Solar Maximum,390,1.07,Solar Maximum,1955,Neural Network,0.5583333333333333
+B: Launch at Solar Maximum,420,1.15,Solar Maximum,2105,HDC,0.9358333333333333
+B: Launch at Solar Maximum,420,1.15,Solar Maximum,2105,Random Forest,0.48083333333333333
+B: Launch at Solar Maximum,420,1.15,Solar Maximum,2105,SVM,0.6066666666666667
+B: Launch at Solar Maximum,420,1.15,Solar Maximum,2105,Neural Network,0.5466666666666666
+B: Launch at Solar Maximum,450,1.23,Solar Maximum,2255,HDC,0.9266666666666666
+B: Launch at Solar Maximum,450,1.23,Solar Maximum,2255,Random Forest,0.48333333333333334
+B: Launch at Solar Maximum,450,1.23,Solar Maximum,2255,SVM,0.5566666666666666
+B: Launch at Solar Maximum,450,1.23,Solar Maximum,2255,Neural Network,0.5375
+B: Launch at Solar Maximum,480,1.32,Solar Maximum,2405,HDC,0.925
+B: Launch at Solar Maximum,480,1.32,Solar Maximum,2405,Random Forest,0.47833333333333333
+B: Launch at Solar Maximum,480,1.32,Solar Maximum,2405,SVM,0.5316666666666666
+B: Launch at Solar Maximum,480,1.32,Solar Maximum,2405,Neural Network,0.5375
+B: Launch at Solar Maximum,510,1.4,Solar Maximum,2555,HDC,0.9275
+B: Launch at Solar Maximum,510,1.4,Solar Maximum,2555,Random Forest,0.48833333333333334
+B: Launch at Solar Maximum,510,1.4,Solar Maximum,2555,SVM,0.5116666666666667
+B: Launch at Solar Maximum,510,1.4,Solar Maximum,2555,Neural Network,0.5416666666666666
+B: Launch at Solar Maximum,540,1.48,Solar Maximum,2705,HDC,0.9275
+B: Launch at Solar Maximum,540,1.48,Solar Maximum,2705,Random Forest,0.4866666666666667
+B: Launch at Solar Maximum,540,1.48,Solar Maximum,2705,SVM,0.5083333333333333
+B: Launch at Solar Maximum,540,1.48,Solar Maximum,2705,Neural Network,0.5266666666666666
+B: Launch at Solar Maximum,570,1.56,Solar Maximum,2855,HDC,0.9275
+B: Launch at Solar Maximum,570,1.56,Solar Maximum,2855,Random Forest,0.48583333333333334
+B: Launch at Solar Maximum,570,1.56,Solar Maximum,2855,SVM,0.5016666666666667
+B: Launch at Solar Maximum,570,1.56,Solar Maximum,2855,Neural Network,0.5291666666666667
+B: Launch at Solar Maximum,600,1.64,Solar Maximum,3005,HDC,0.9275
+B: Launch at Solar Maximum,600,1.64,Solar Maximum,3005,Random Forest,0.49333333333333335
+B: Launch at Solar Maximum,600,1.64,Solar Maximum,3005,SVM,0.5
+B: Launch at Solar Maximum,600,1.64,Solar Maximum,3005,Neural Network,0.5291666666666667
+B: Launch at Solar Maximum,630,1.73,Solar Maximum,3155,HDC,0.9225
+B: Launch at Solar Maximum,630,1.73,Solar Maximum,3155,Random Forest,0.4891666666666667
+B: Launch at Solar Maximum,630,1.73,Solar Maximum,3155,SVM,0.5008333333333334
+B: Launch at Solar Maximum,630,1.73,Solar Maximum,3155,Neural Network,0.5216666666666666
+B: Launch at Solar Maximum,660,1.81,Solar Maximum,3305,HDC,0.9241666666666667
+B: Launch at Solar Maximum,660,1.81,Solar Maximum,3305,Random Forest,0.4866666666666667
+B: Launch at Solar Maximum,660,1.81,Solar Maximum,3305,SVM,0.5
+B: Launch at Solar Maximum,660,1.81,Solar Maximum,3305,Neural Network,0.5233333333333333
+B: Launch at Solar Maximum,690,1.89,Solar Maximum,3455,HDC,0.92
+B: Launch at Solar Maximum,690,1.89,Solar Maximum,3455,Random Forest,0.4875
+B: Launch at Solar Maximum,690,1.89,Solar Maximum,3455,SVM,0.5
+B: Launch at Solar Maximum,690,1.89,Solar Maximum,3455,Neural Network,0.5291666666666667
+B: Launch at Solar Maximum,720,1.97,Solar Maximum,3605,HDC,0.9233333333333333
+B: Launch at Solar Maximum,720,1.97,Solar Maximum,3605,Random Forest,0.47833333333333333
+B: Launch at Solar Maximum,720,1.97,Solar Maximum,3605,SVM,0.5
+B: Launch at Solar Maximum,720,1.97,Solar Maximum,3605,Neural Network,0.5316666666666666
+B: Launch at Solar Maximum,750,2.05,Descending,3692,HDC,0.9166666666666666
+B: Launch at Solar Maximum,750,2.05,Descending,3692,Random Forest,0.49583333333333335
+B: Launch at Solar Maximum,750,2.05,Descending,3692,SVM,0.5
+B: Launch at Solar Maximum,750,2.05,Descending,3692,Neural Network,0.5166666666666667
+B: Launch at Solar Maximum,780,2.14,Descending,3752,HDC,0.9166666666666666
+B: Launch at Solar Maximum,780,2.14,Descending,3752,Random Forest,0.49
+B: Launch at Solar Maximum,780,2.14,Descending,3752,SVM,0.5
+B: Launch at Solar Maximum,780,2.14,Descending,3752,Neural Network,0.5158333333333334
+B: Launch at Solar Maximum,810,2.22,Descending,3812,HDC,0.9191666666666667
+B: Launch at Solar Maximum,810,2.22,Descending,3812,Random Forest,0.4866666666666667
+B: Launch at Solar Maximum,810,2.22,Descending,3812,SVM,0.5
+B: Launch at Solar Maximum,810,2.22,Descending,3812,Neural Network,0.5133333333333333
+B: Launch at Solar Maximum,840,2.3,Descending,3872,HDC,0.9125
+B: Launch at Solar Maximum,840,2.3,Descending,3872,Random Forest,0.49083333333333334
+B: Launch at Solar Maximum,840,2.3,Descending,3872,SVM,0.5
+B: Launch at Solar Maximum,840,2.3,Descending,3872,Neural Network,0.5183333333333333
+B: Launch at Solar Maximum,870,2.38,Descending,3932,HDC,0.9158333333333334
+B: Launch at Solar Maximum,870,2.38,Descending,3932,Random Forest,0.49416666666666664
+B: Launch at Solar Maximum,870,2.38,Descending,3932,SVM,0.5
+B: Launch at Solar Maximum,870,2.38,Descending,3932,Neural Network,0.5216666666666666
+B: Launch at Solar Maximum,900,2.47,Descending,3992,HDC,0.9108333333333334
+B: Launch at Solar Maximum,900,2.47,Descending,3992,Random Forest,0.49583333333333335
+B: Launch at Solar Maximum,900,2.47,Descending,3992,SVM,0.5
+B: Launch at Solar Maximum,900,2.47,Descending,3992,Neural Network,0.5183333333333333
+B: Launch at Solar Maximum,930,2.55,Descending,4052,HDC,0.9108333333333334
+B: Launch at Solar Maximum,930,2.55,Descending,4052,Random Forest,0.49333333333333335
+B: Launch at Solar Maximum,930,2.55,Descending,4052,SVM,0.5
+B: Launch at Solar Maximum,930,2.55,Descending,4052,Neural Network,0.5141666666666667
+B: Launch at Solar Maximum,960,2.63,Descending,4112,HDC,0.9066666666666666
+B: Launch at Solar Maximum,960,2.63,Descending,4112,Random Forest,0.49333333333333335
+B: Launch at Solar Maximum,960,2.63,Descending,4112,SVM,0.5
+B: Launch at Solar Maximum,960,2.63,Descending,4112,Neural Network,0.5091666666666667
+B: Launch at Solar Maximum,990,2.71,Descending,4172,HDC,0.9108333333333334
+B: Launch at Solar Maximum,990,2.71,Descending,4172,Random Forest,0.49083333333333334
+B: Launch at Solar Maximum,990,2.71,Descending,4172,SVM,0.5
+B: Launch at Solar Maximum,990,2.71,Descending,4172,Neural Network,0.5166666666666667
+B: Launch at Solar Maximum,1020,2.79,Descending,4232,HDC,0.9066666666666666
+B: Launch at Solar Maximum,1020,2.79,Descending,4232,Random Forest,0.49083333333333334
+B: Launch at Solar Maximum,1020,2.79,Descending,4232,SVM,0.5
+B: Launch at Solar Maximum,1020,2.79,Descending,4232,Neural Network,0.5166666666666667
+B: Launch at Solar Maximum,1050,2.88,Descending,4292,HDC,0.9075
+B: Launch at Solar Maximum,1050,2.88,Descending,4292,Random Forest,0.5008333333333334
+B: Launch at Solar Maximum,1050,2.88,Descending,4292,SVM,0.5
+B: Launch at Solar Maximum,1050,2.88,Descending,4292,Neural Network,0.5158333333333334
+B: Launch at Solar Maximum,1080,2.96,Descending,4352,HDC,0.905
+B: Launch at Solar Maximum,1080,2.96,Descending,4352,Random Forest,0.4925
+B: Launch at Solar Maximum,1080,2.96,Descending,4352,SVM,0.5
+B: Launch at Solar Maximum,1080,2.96,Descending,4352,Neural Network,0.5166666666666667
+B: Launch at Solar Maximum,1110,3.04,Descending,4412,HDC,0.9
+B: Launch at Solar Maximum,1110,3.04,Descending,4412,Random Forest,0.49083333333333334
+B: Launch at Solar Maximum,1110,3.04,Descending,4412,SVM,0.5
+B: Launch at Solar Maximum,1110,3.04,Descending,4412,Neural Network,0.5166666666666667
+B: Launch at Solar Maximum,1140,3.12,Descending,4472,HDC,0.9041666666666667
+B: Launch at Solar Maximum,1140,3.12,Descending,4472,Random Forest,0.49666666666666665
+B: Launch at Solar Maximum,1140,3.12,Descending,4472,SVM,0.5
+B: Launch at Solar Maximum,1140,3.12,Descending,4472,Neural Network,0.5166666666666667
+B: Launch at Solar Maximum,1170,3.21,Descending,4532,HDC,0.8983333333333333
+B: Launch at Solar Maximum,1170,3.21,Descending,4532,Random Forest,0.49333333333333335
+B: Launch at Solar Maximum,1170,3.21,Descending,4532,SVM,0.5
+B: Launch at Solar Maximum,1170,3.21,Descending,4532,Neural Network,0.5183333333333333
+B: Launch at Solar Maximum,1200,3.29,Descending,4592,HDC,0.8966666666666666
+B: Launch at Solar Maximum,1200,3.29,Descending,4592,Random Forest,0.49333333333333335
+B: Launch at Solar Maximum,1200,3.29,Descending,4592,SVM,0.5
+B: Launch at Solar Maximum,1200,3.29,Descending,4592,Neural Network,0.5191666666666667
+B: Launch at Solar Maximum,1230,3.37,Descending,4652,HDC,0.9
+B: Launch at Solar Maximum,1230,3.37,Descending,4652,Random Forest,0.4891666666666667
+B: Launch at Solar Maximum,1230,3.37,Descending,4652,SVM,0.5
+B: Launch at Solar Maximum,1230,3.37,Descending,4652,Neural Network,0.52
+B: Launch at Solar Maximum,1260,3.45,Descending,4712,HDC,0.9075
+B: Launch at Solar Maximum,1260,3.45,Descending,4712,Random Forest,0.49333333333333335
+B: Launch at Solar Maximum,1260,3.45,Descending,4712,SVM,0.5
+B: Launch at Solar Maximum,1260,3.45,Descending,4712,Neural Network,0.5133333333333333
+B: Launch at Solar Maximum,1290,3.53,Descending,4772,HDC,0.9033333333333333
+B: Launch at Solar Maximum,1290,3.53,Descending,4772,Random Forest,0.49666666666666665
+B: Launch at Solar Maximum,1290,3.53,Descending,4772,SVM,0.5
+B: Launch at Solar Maximum,1290,3.53,Descending,4772,Neural Network,0.5116666666666667
+B: Launch at Solar Maximum,1320,3.62,Descending,4832,HDC,0.9041666666666667
+B: Launch at Solar Maximum,1320,3.62,Descending,4832,Random Forest,0.485
+B: Launch at Solar Maximum,1320,3.62,Descending,4832,SVM,0.5
+B: Launch at Solar Maximum,1320,3.62,Descending,4832,Neural Network,0.5183333333333333
+B: Launch at Solar Maximum,1350,3.7,Descending,4892,HDC,0.8991666666666667
+B: Launch at Solar Maximum,1350,3.7,Descending,4892,Random Forest,0.4866666666666667
+B: Launch at Solar Maximum,1350,3.7,Descending,4892,SVM,0.5
+B: Launch at Solar Maximum,1350,3.7,Descending,4892,Neural Network,0.5141666666666667
+B: Launch at Solar Maximum,1380,3.78,Descending,4952,HDC,0.9025
+B: Launch at Solar Maximum,1380,3.78,Descending,4952,Random Forest,0.49083333333333334
+B: Launch at Solar Maximum,1380,3.78,Descending,4952,SVM,0.5
+B: Launch at Solar Maximum,1380,3.78,Descending,4952,Neural Network,0.5158333333333334
+B: Launch at Solar Maximum,1410,3.86,Descending,5012,HDC,0.9041666666666667
+B: Launch at Solar Maximum,1410,3.86,Descending,5012,Random Forest,0.49833333333333335
+B: Launch at Solar Maximum,1410,3.86,Descending,5012,SVM,0.5
+B: Launch at Solar Maximum,1410,3.86,Descending,5012,Neural Network,0.515
+B: Launch at Solar Maximum,1440,3.95,Descending,5072,HDC,0.9016666666666666
+B: Launch at Solar Maximum,1440,3.95,Descending,5072,Random Forest,0.4891666666666667
+B: Launch at Solar Maximum,1440,3.95,Descending,5072,SVM,0.5
+B: Launch at Solar Maximum,1440,3.95,Descending,5072,Neural Network,0.515
+B: Launch at Solar Maximum,1470,4.03,Descending,5132,HDC,0.8966666666666666
+B: Launch at Solar Maximum,1470,4.03,Descending,5132,Random Forest,0.4875
+B: Launch at Solar Maximum,1470,4.03,Descending,5132,SVM,0.5
+B: Launch at Solar Maximum,1470,4.03,Descending,5132,Neural Network,0.5133333333333333
+B: Launch at Solar Maximum,1500,4.11,Descending,5192,HDC,0.8966666666666666
+B: Launch at Solar Maximum,1500,4.11,Descending,5192,Random Forest,0.49916666666666665
+B: Launch at Solar Maximum,1500,4.11,Descending,5192,SVM,0.5
+B: Launch at Solar Maximum,1500,4.11,Descending,5192,Neural Network,0.5116666666666667
+B: Launch at Solar Maximum,1530,4.19,Descending,5252,HDC,0.9033333333333333
+B: Launch at Solar Maximum,1530,4.19,Descending,5252,Random Forest,0.495
+B: Launch at Solar Maximum,1530,4.19,Descending,5252,SVM,0.5
+B: Launch at Solar Maximum,1530,4.19,Descending,5252,Neural Network,0.5075
+B: Launch at Solar Maximum,1560,4.27,Descending,5312,HDC,0.8966666666666666
+B: Launch at Solar Maximum,1560,4.27,Descending,5312,Random Forest,0.49416666666666664
+B: Launch at Solar Maximum,1560,4.27,Descending,5312,SVM,0.5
+B: Launch at Solar Maximum,1560,4.27,Descending,5312,Neural Network,0.515
+B: Launch at Solar Maximum,1590,4.36,Descending,5372,HDC,0.8958333333333334
+B: Launch at Solar Maximum,1590,4.36,Descending,5372,Random Forest,0.495
+B: Launch at Solar Maximum,1590,4.36,Descending,5372,SVM,0.5
+B: Launch at Solar Maximum,1590,4.36,Descending,5372,Neural Network,0.51
+B: Launch at Solar Maximum,1620,4.44,Descending,5432,HDC,0.8941666666666667
+B: Launch at Solar Maximum,1620,4.44,Descending,5432,Random Forest,0.48833333333333334
+B: Launch at Solar Maximum,1620,4.44,Descending,5432,SVM,0.5
+B: Launch at Solar Maximum,1620,4.44,Descending,5432,Neural Network,0.5066666666666667
+B: Launch at Solar Maximum,1650,4.52,Descending,5492,HDC,0.89
+B: Launch at Solar Maximum,1650,4.52,Descending,5492,Random Forest,0.4975
+B: Launch at Solar Maximum,1650,4.52,Descending,5492,SVM,0.5
+B: Launch at Solar Maximum,1650,4.52,Descending,5492,Neural Network,0.52
+B: Launch at Solar Maximum,1680,4.6,Descending,5552,HDC,0.8858333333333334
+B: Launch at Solar Maximum,1680,4.6,Descending,5552,Random Forest,0.5025
+B: Launch at Solar Maximum,1680,4.6,Descending,5552,SVM,0.5
+B: Launch at Solar Maximum,1680,4.6,Descending,5552,Neural Network,0.5083333333333333
+B: Launch at Solar Maximum,1710,4.68,Descending,5612,HDC,0.8833333333333333
+B: Launch at Solar Maximum,1710,4.68,Descending,5612,Random Forest,0.495
+B: Launch at Solar Maximum,1710,4.68,Descending,5612,SVM,0.5
+B: Launch at Solar Maximum,1710,4.68,Descending,5612,Neural Network,0.5125
+B: Launch at Solar Maximum,1740,4.77,Descending,5672,HDC,0.8825
+B: Launch at Solar Maximum,1740,4.77,Descending,5672,Random Forest,0.49
+B: Launch at Solar Maximum,1740,4.77,Descending,5672,SVM,0.5
+B: Launch at Solar Maximum,1740,4.77,Descending,5672,Neural Network,0.5141666666666667
+B: Launch at Solar Maximum,1770,4.85,Descending,5732,HDC,0.8825
+B: Launch at Solar Maximum,1770,4.85,Descending,5732,Random Forest,0.4975
+B: Launch at Solar Maximum,1770,4.85,Descending,5732,SVM,0.5
+B: Launch at Solar Maximum,1770,4.85,Descending,5732,Neural Network,0.51
+B: Launch at Solar Maximum,1800,4.93,Descending,5792,HDC,0.8883333333333333
+B: Launch at Solar Maximum,1800,4.93,Descending,5792,Random Forest,0.49333333333333335
+B: Launch at Solar Maximum,1800,4.93,Descending,5792,SVM,0.5
+B: Launch at Solar Maximum,1800,4.93,Descending,5792,Neural Network,0.5083333333333333
+B: Launch at Solar Maximum,1830,5.01,Solar Minimum,5846,HDC,0.8858333333333334
+B: Launch at Solar Maximum,1830,5.01,Solar Minimum,5846,Random Forest,0.4875
+B: Launch at Solar Maximum,1830,5.01,Solar Minimum,5846,SVM,0.5
+B: Launch at Solar Maximum,1830,5.01,Solar Minimum,5846,Neural Network,0.5025
+B: Launch at Solar Maximum,1860,5.1,Solar Minimum,5876,HDC,0.8841666666666667
+B: Launch at Solar Maximum,1860,5.1,Solar Minimum,5876,Random Forest,0.48583333333333334
+B: Launch at Solar Maximum,1860,5.1,Solar Minimum,5876,SVM,0.5
+B: Launch at Solar Maximum,1860,5.1,Solar Minimum,5876,Neural Network,0.5108333333333334
+B: Launch at Solar Maximum,1890,5.18,Solar Minimum,5906,HDC,0.8791666666666667
+B: Launch at Solar Maximum,1890,5.18,Solar Minimum,5906,Random Forest,0.49833333333333335
+B: Launch at Solar Maximum,1890,5.18,Solar Minimum,5906,SVM,0.5
+B: Launch at Solar Maximum,1890,5.18,Solar Minimum,5906,Neural Network,0.5058333333333334
+B: Launch at Solar Maximum,1920,5.26,Solar Minimum,5936,HDC,0.88
+B: Launch at Solar Maximum,1920,5.26,Solar Minimum,5936,Random Forest,0.5008333333333334
+B: Launch at Solar Maximum,1920,5.26,Solar Minimum,5936,SVM,0.5
+B: Launch at Solar Maximum,1920,5.26,Solar Minimum,5936,Neural Network,0.5141666666666667
+B: Launch at Solar Maximum,1950,5.34,Solar Minimum,5966,HDC,0.8783333333333333
+B: Launch at Solar Maximum,1950,5.34,Solar Minimum,5966,Random Forest,0.4891666666666667
+B: Launch at Solar Maximum,1950,5.34,Solar Minimum,5966,SVM,0.5
+B: Launch at Solar Maximum,1950,5.34,Solar Minimum,5966,Neural Network,0.52
+B: Launch at Solar Maximum,1980,5.42,Solar Minimum,5996,HDC,0.8833333333333333
+B: Launch at Solar Maximum,1980,5.42,Solar Minimum,5996,Random Forest,0.49416666666666664
+B: Launch at Solar Maximum,1980,5.42,Solar Minimum,5996,SVM,0.5
+B: Launch at Solar Maximum,1980,5.42,Solar Minimum,5996,Neural Network,0.5116666666666667
+B: Launch at Solar Maximum,2010,5.51,Solar Minimum,6026,HDC,0.885
+B: Launch at Solar Maximum,2010,5.51,Solar Minimum,6026,Random Forest,0.49583333333333335
+B: Launch at Solar Maximum,2010,5.51,Solar Minimum,6026,SVM,0.5
+B: Launch at Solar Maximum,2010,5.51,Solar Minimum,6026,Neural Network,0.5141666666666667
+B: Launch at Solar Maximum,2040,5.59,Solar Minimum,6056,HDC,0.8825
+B: Launch at Solar Maximum,2040,5.59,Solar Minimum,6056,Random Forest,0.49416666666666664
+B: Launch at Solar Maximum,2040,5.59,Solar Minimum,6056,SVM,0.5
+B: Launch at Solar Maximum,2040,5.59,Solar Minimum,6056,Neural Network,0.5158333333333334
+B: Launch at Solar Maximum,2070,5.67,Solar Minimum,6086,HDC,0.8783333333333333
+B: Launch at Solar Maximum,2070,5.67,Solar Minimum,6086,Random Forest,0.49416666666666664
+B: Launch at Solar Maximum,2070,5.67,Solar Minimum,6086,SVM,0.5
+B: Launch at Solar Maximum,2070,5.67,Solar Minimum,6086,Neural Network,0.5058333333333334
+B: Launch at Solar Maximum,2100,5.75,Solar Minimum,6116,HDC,0.8791666666666667
+B: Launch at Solar Maximum,2100,5.75,Solar Minimum,6116,Random Forest,0.495
+B: Launch at Solar Maximum,2100,5.75,Solar Minimum,6116,SVM,0.5
+B: Launch at Solar Maximum,2100,5.75,Solar Minimum,6116,Neural Network,0.5133333333333333
+B: Launch at Solar Maximum,2130,5.84,Solar Minimum,6146,HDC,0.8791666666666667
+B: Launch at Solar Maximum,2130,5.84,Solar Minimum,6146,Random Forest,0.495
+B: Launch at Solar Maximum,2130,5.84,Solar Minimum,6146,SVM,0.5
+B: Launch at Solar Maximum,2130,5.84,Solar Minimum,6146,Neural Network,0.5125
+B: Launch at Solar Maximum,2160,5.92,Solar Minimum,6176,HDC,0.875
+B: Launch at Solar Maximum,2160,5.92,Solar Minimum,6176,Random Forest,0.49083333333333334
+B: Launch at Solar Maximum,2160,5.92,Solar Minimum,6176,SVM,0.5
+B: Launch at Solar Maximum,2160,5.92,Solar Minimum,6176,Neural Network,0.51
+B: Launch at Solar Maximum,2190,6.0,Solar Minimum,6206,HDC,0.8716666666666667
+B: Launch at Solar Maximum,2190,6.0,Solar Minimum,6206,Random Forest,0.495
+B: Launch at Solar Maximum,2190,6.0,Solar Minimum,6206,SVM,0.5
+B: Launch at Solar Maximum,2190,6.0,Solar Minimum,6206,Neural Network,0.5141666666666667
+B: Launch at Solar Maximum,2220,6.08,Solar Minimum,6236,HDC,0.8683333333333333
+B: Launch at Solar Maximum,2220,6.08,Solar Minimum,6236,Random Forest,0.49416666666666664
+B: Launch at Solar Maximum,2220,6.08,Solar Minimum,6236,SVM,0.5
+B: Launch at Solar Maximum,2220,6.08,Solar Minimum,6236,Neural Network,0.5158333333333334
+B: Launch at Solar Maximum,2250,6.16,Solar Minimum,6266,HDC,0.8691666666666666
+B: Launch at Solar Maximum,2250,6.16,Solar Minimum,6266,Random Forest,0.4925
+B: Launch at Solar Maximum,2250,6.16,Solar Minimum,6266,SVM,0.5
+B: Launch at Solar Maximum,2250,6.16,Solar Minimum,6266,Neural Network,0.5116666666666667
+B: Launch at Solar Maximum,2280,6.25,Solar Minimum,6296,HDC,0.8658333333333333
+B: Launch at Solar Maximum,2280,6.25,Solar Minimum,6296,Random Forest,0.48833333333333334
+B: Launch at Solar Maximum,2280,6.25,Solar Minimum,6296,SVM,0.5
+B: Launch at Solar Maximum,2280,6.25,Solar Minimum,6296,Neural Network,0.5183333333333333
+B: Launch at Solar Maximum,2310,6.33,Solar Minimum,6326,HDC,0.8708333333333333
+B: Launch at Solar Maximum,2310,6.33,Solar Minimum,6326,Random Forest,0.4975
+B: Launch at Solar Maximum,2310,6.33,Solar Minimum,6326,SVM,0.5
+B: Launch at Solar Maximum,2310,6.33,Solar Minimum,6326,Neural Network,0.515
+B: Launch at Solar Maximum,2340,6.41,Solar Minimum,6356,HDC,0.8675
+B: Launch at Solar Maximum,2340,6.41,Solar Minimum,6356,Random Forest,0.49166666666666664
+B: Launch at Solar Maximum,2340,6.41,Solar Minimum,6356,SVM,0.5
+B: Launch at Solar Maximum,2340,6.41,Solar Minimum,6356,Neural Network,0.5125
+B: Launch at Solar Maximum,2370,6.49,Solar Minimum,6386,HDC,0.8691666666666666
+B: Launch at Solar Maximum,2370,6.49,Solar Minimum,6386,Random Forest,0.4925
+B: Launch at Solar Maximum,2370,6.49,Solar Minimum,6386,SVM,0.5
+B: Launch at Solar Maximum,2370,6.49,Solar Minimum,6386,Neural Network,0.5075
+B: Launch at Solar Maximum,2400,6.58,Solar Minimum,6416,HDC,0.8675
+B: Launch at Solar Maximum,2400,6.58,Solar Minimum,6416,Random Forest,0.4925
+B: Launch at Solar Maximum,2400,6.58,Solar Minimum,6416,SVM,0.5
+B: Launch at Solar Maximum,2400,6.58,Solar Minimum,6416,Neural Network,0.5091666666666667
+B: Launch at Solar Maximum,2430,6.66,Solar Minimum,6446,HDC,0.8658333333333333
+B: Launch at Solar Maximum,2430,6.66,Solar Minimum,6446,Random Forest,0.49166666666666664
+B: Launch at Solar Maximum,2430,6.66,Solar Minimum,6446,SVM,0.5
+B: Launch at Solar Maximum,2430,6.66,Solar Minimum,6446,Neural Network,0.5108333333333334
+B: Launch at Solar Maximum,2460,6.74,Solar Minimum,6476,HDC,0.8666666666666667
+B: Launch at Solar Maximum,2460,6.74,Solar Minimum,6476,Random Forest,0.4975
+B: Launch at Solar Maximum,2460,6.74,Solar Minimum,6476,SVM,0.5
+B: Launch at Solar Maximum,2460,6.74,Solar Minimum,6476,Neural Network,0.5075
+B: Launch at Solar Maximum,2490,6.82,Solar Minimum,6506,HDC,0.8666666666666667
+B: Launch at Solar Maximum,2490,6.82,Solar Minimum,6506,Random Forest,0.4925
+B: Launch at Solar Maximum,2490,6.82,Solar Minimum,6506,SVM,0.5
+B: Launch at Solar Maximum,2490,6.82,Solar Minimum,6506,Neural Network,0.5116666666666667
+B: Launch at Solar Maximum,2520,6.9,Solar Minimum,6536,HDC,0.8641666666666666
+B: Launch at Solar Maximum,2520,6.9,Solar Minimum,6536,Random Forest,0.49666666666666665
+B: Launch at Solar Maximum,2520,6.9,Solar Minimum,6536,SVM,0.5
+B: Launch at Solar Maximum,2520,6.9,Solar Minimum,6536,Neural Network,0.5158333333333334
+B: Launch at Solar Maximum,2550,6.99,Solar Minimum,6566,HDC,0.8708333333333333
+B: Launch at Solar Maximum,2550,6.99,Solar Minimum,6566,Random Forest,0.49583333333333335
+B: Launch at Solar Maximum,2550,6.99,Solar Minimum,6566,SVM,0.5
+B: Launch at Solar Maximum,2550,6.99,Solar Minimum,6566,Neural Network,0.5116666666666667
+B: Launch at Solar Maximum,2580,7.07,Solar Minimum,6596,HDC,0.8683333333333333
+B: Launch at Solar Maximum,2580,7.07,Solar Minimum,6596,Random Forest,0.4975
+B: Launch at Solar Maximum,2580,7.07,Solar Minimum,6596,SVM,0.5
+B: Launch at Solar Maximum,2580,7.07,Solar Minimum,6596,Neural Network,0.5158333333333334
+B: Launch at Solar Maximum,2610,7.15,Solar Minimum,6626,HDC,0.8675
+B: Launch at Solar Maximum,2610,7.15,Solar Minimum,6626,Random Forest,0.49083333333333334
+B: Launch at Solar Maximum,2610,7.15,Solar Minimum,6626,SVM,0.5
+B: Launch at Solar Maximum,2610,7.15,Solar Minimum,6626,Neural Network,0.5058333333333334
+B: Launch at Solar Maximum,2640,7.23,Solar Minimum,6656,HDC,0.8708333333333333
+B: Launch at Solar Maximum,2640,7.23,Solar Minimum,6656,Random Forest,0.49166666666666664
+B: Launch at Solar Maximum,2640,7.23,Solar Minimum,6656,SVM,0.5
+B: Launch at Solar Maximum,2640,7.23,Solar Minimum,6656,Neural Network,0.5133333333333333
+B: Launch at Solar Maximum,2670,7.32,Solar Minimum,6686,HDC,0.8691666666666666
+B: Launch at Solar Maximum,2670,7.32,Solar Minimum,6686,Random Forest,0.49666666666666665
+B: Launch at Solar Maximum,2670,7.32,Solar Minimum,6686,SVM,0.5
+B: Launch at Solar Maximum,2670,7.32,Solar Minimum,6686,Neural Network,0.51
+B: Launch at Solar Maximum,2700,7.4,Solar Minimum,6716,HDC,0.8641666666666666
+B: Launch at Solar Maximum,2700,7.4,Solar Minimum,6716,Random Forest,0.49083333333333334
+B: Launch at Solar Maximum,2700,7.4,Solar Minimum,6716,SVM,0.5
+B: Launch at Solar Maximum,2700,7.4,Solar Minimum,6716,Neural Network,0.5
+B: Launch at Solar Maximum,2730,7.48,Solar Minimum,6746,HDC,0.865
+B: Launch at Solar Maximum,2730,7.48,Solar Minimum,6746,Random Forest,0.49
+B: Launch at Solar Maximum,2730,7.48,Solar Minimum,6746,SVM,0.5
+B: Launch at Solar Maximum,2730,7.48,Solar Minimum,6746,Neural Network,0.5075
+B: Launch at Solar Maximum,2760,7.56,Solar Minimum,6776,HDC,0.8625
+B: Launch at Solar Maximum,2760,7.56,Solar Minimum,6776,Random Forest,0.49583333333333335
+B: Launch at Solar Maximum,2760,7.56,Solar Minimum,6776,SVM,0.5
+B: Launch at Solar Maximum,2760,7.56,Solar Minimum,6776,Neural Network,0.5058333333333334
+B: Launch at Solar Maximum,2790,7.64,Solar Minimum,6806,HDC,0.8625
+B: Launch at Solar Maximum,2790,7.64,Solar Minimum,6806,Random Forest,0.49583333333333335
+B: Launch at Solar Maximum,2790,7.64,Solar Minimum,6806,SVM,0.5
+B: Launch at Solar Maximum,2790,7.64,Solar Minimum,6806,Neural Network,0.5066666666666667
+B: Launch at Solar Maximum,2820,7.73,Solar Minimum,6836,HDC,0.865
+B: Launch at Solar Maximum,2820,7.73,Solar Minimum,6836,Random Forest,0.48833333333333334
+B: Launch at Solar Maximum,2820,7.73,Solar Minimum,6836,SVM,0.5
+B: Launch at Solar Maximum,2820,7.73,Solar Minimum,6836,Neural Network,0.5083333333333333
+B: Launch at Solar Maximum,2850,7.81,Solar Minimum,6866,HDC,0.865
+B: Launch at Solar Maximum,2850,7.81,Solar Minimum,6866,Random Forest,0.49833333333333335
+B: Launch at Solar Maximum,2850,7.81,Solar Minimum,6866,SVM,0.5
+B: Launch at Solar Maximum,2850,7.81,Solar Minimum,6866,Neural Network,0.5091666666666667
+B: Launch at Solar Maximum,2880,7.89,Solar Minimum,6896,HDC,0.865
+B: Launch at Solar Maximum,2880,7.89,Solar Minimum,6896,Random Forest,0.4866666666666667
+B: Launch at Solar Maximum,2880,7.89,Solar Minimum,6896,SVM,0.5
+B: Launch at Solar Maximum,2880,7.89,Solar Minimum,6896,Neural Network,0.5075
+B: Launch at Solar Maximum,2910,7.97,Solar Minimum,6926,HDC,0.8616666666666667
+B: Launch at Solar Maximum,2910,7.97,Solar Minimum,6926,Random Forest,0.49166666666666664
+B: Launch at Solar Maximum,2910,7.97,Solar Minimum,6926,SVM,0.5
+B: Launch at Solar Maximum,2910,7.97,Solar Minimum,6926,Neural Network,0.5066666666666667
+B: Launch at Solar Maximum,2940,8.05,Ascending,6998,HDC,0.8508333333333333
+B: Launch at Solar Maximum,2940,8.05,Ascending,6998,Random Forest,0.49416666666666664
+B: Launch at Solar Maximum,2940,8.05,Ascending,6998,SVM,0.5
+B: Launch at Solar Maximum,2940,8.05,Ascending,6998,Neural Network,0.5125
+B: Launch at Solar Maximum,2970,8.14,Ascending,7088,HDC,0.8525
+B: Launch at Solar Maximum,2970,8.14,Ascending,7088,Random Forest,0.49666666666666665
+B: Launch at Solar Maximum,2970,8.14,Ascending,7088,SVM,0.5
+B: Launch at Solar Maximum,2970,8.14,Ascending,7088,Neural Network,0.51
+B: Launch at Solar Maximum,3000,8.22,Ascending,7178,HDC,0.8541666666666666
+B: Launch at Solar Maximum,3000,8.22,Ascending,7178,Random Forest,0.49416666666666664
+B: Launch at Solar Maximum,3000,8.22,Ascending,7178,SVM,0.5
+B: Launch at Solar Maximum,3000,8.22,Ascending,7178,Neural Network,0.5141666666666667
+B: Launch at Solar Maximum,3030,8.3,Ascending,7268,HDC,0.8558333333333333
+B: Launch at Solar Maximum,3030,8.3,Ascending,7268,Random Forest,0.49333333333333335
+B: Launch at Solar Maximum,3030,8.3,Ascending,7268,SVM,0.5
+B: Launch at Solar Maximum,3030,8.3,Ascending,7268,Neural Network,0.5025
+B: Launch at Solar Maximum,3060,8.38,Ascending,7358,HDC,0.8541666666666666
+B: Launch at Solar Maximum,3060,8.38,Ascending,7358,Random Forest,0.49583333333333335
+B: Launch at Solar Maximum,3060,8.38,Ascending,7358,SVM,0.5
+B: Launch at Solar Maximum,3060,8.38,Ascending,7358,Neural Network,0.5016666666666667
+B: Launch at Solar Maximum,3090,8.47,Ascending,7448,HDC,0.8483333333333334
+B: Launch at Solar Maximum,3090,8.47,Ascending,7448,Random Forest,0.4975
+B: Launch at Solar Maximum,3090,8.47,Ascending,7448,SVM,0.5
+B: Launch at Solar Maximum,3090,8.47,Ascending,7448,Neural Network,0.5133333333333333
+B: Launch at Solar Maximum,3120,8.55,Ascending,7538,HDC,0.8441666666666666
+B: Launch at Solar Maximum,3120,8.55,Ascending,7538,Random Forest,0.5025
+B: Launch at Solar Maximum,3120,8.55,Ascending,7538,SVM,0.5
+B: Launch at Solar Maximum,3120,8.55,Ascending,7538,Neural Network,0.5091666666666667
+B: Launch at Solar Maximum,3150,8.63,Ascending,7628,HDC,0.8366666666666667
+B: Launch at Solar Maximum,3150,8.63,Ascending,7628,Random Forest,0.4925
+B: Launch at Solar Maximum,3150,8.63,Ascending,7628,SVM,0.5
+B: Launch at Solar Maximum,3150,8.63,Ascending,7628,Neural Network,0.5091666666666667
+B: Launch at Solar Maximum,3180,8.71,Ascending,7718,HDC,0.8375
+B: Launch at Solar Maximum,3180,8.71,Ascending,7718,Random Forest,0.48833333333333334
+B: Launch at Solar Maximum,3180,8.71,Ascending,7718,SVM,0.5
+B: Launch at Solar Maximum,3180,8.71,Ascending,7718,Neural Network,0.5141666666666667
+B: Launch at Solar Maximum,3210,8.79,Ascending,7808,HDC,0.8366666666666667
+B: Launch at Solar Maximum,3210,8.79,Ascending,7808,Random Forest,0.49583333333333335
+B: Launch at Solar Maximum,3210,8.79,Ascending,7808,SVM,0.5
+B: Launch at Solar Maximum,3210,8.79,Ascending,7808,Neural Network,0.5166666666666667
+B: Launch at Solar Maximum,3240,8.88,Ascending,7898,HDC,0.8358333333333333
+B: Launch at Solar Maximum,3240,8.88,Ascending,7898,Random Forest,0.48833333333333334
+B: Launch at Solar Maximum,3240,8.88,Ascending,7898,SVM,0.5
+B: Launch at Solar Maximum,3240,8.88,Ascending,7898,Neural Network,0.5091666666666667
+B: Launch at Solar Maximum,3270,8.96,Ascending,7988,HDC,0.8333333333333334
+B: Launch at Solar Maximum,3270,8.96,Ascending,7988,Random Forest,0.5
+B: Launch at Solar Maximum,3270,8.96,Ascending,7988,SVM,0.5
+B: Launch at Solar Maximum,3270,8.96,Ascending,7988,Neural Network,0.505
+B: Launch at Solar Maximum,3300,9.04,Ascending,8078,HDC,0.835
+B: Launch at Solar Maximum,3300,9.04,Ascending,8078,Random Forest,0.4891666666666667
+B: Launch at Solar Maximum,3300,9.04,Ascending,8078,SVM,0.5
+B: Launch at Solar Maximum,3300,9.04,Ascending,8078,Neural Network,0.5108333333333334
+B: Launch at Solar Maximum,3330,9.12,Ascending,8168,HDC,0.8258333333333333
+B: Launch at Solar Maximum,3330,9.12,Ascending,8168,Random Forest,0.4975
+B: Launch at Solar Maximum,3330,9.12,Ascending,8168,SVM,0.5
+B: Launch at Solar Maximum,3330,9.12,Ascending,8168,Neural Network,0.5083333333333333
+B: Launch at Solar Maximum,3360,9.21,Ascending,8258,HDC,0.8225
+B: Launch at Solar Maximum,3360,9.21,Ascending,8258,Random Forest,0.49416666666666664
+B: Launch at Solar Maximum,3360,9.21,Ascending,8258,SVM,0.5
+B: Launch at Solar Maximum,3360,9.21,Ascending,8258,Neural Network,0.5016666666666667
+B: Launch at Solar Maximum,3390,9.29,Ascending,8348,HDC,0.8166666666666667
+B: Launch at Solar Maximum,3390,9.29,Ascending,8348,Random Forest,0.4891666666666667
+B: Launch at Solar Maximum,3390,9.29,Ascending,8348,SVM,0.5
+B: Launch at Solar Maximum,3390,9.29,Ascending,8348,Neural Network,0.5075
+B: Launch at Solar Maximum,3420,9.37,Ascending,8438,HDC,0.8166666666666667
+B: Launch at Solar Maximum,3420,9.37,Ascending,8438,Random Forest,0.49666666666666665
+B: Launch at Solar Maximum,3420,9.37,Ascending,8438,SVM,0.5
+B: Launch at Solar Maximum,3420,9.37,Ascending,8438,Neural Network,0.5066666666666667
+B: Launch at Solar Maximum,3450,9.45,Ascending,8528,HDC,0.8216666666666667
+B: Launch at Solar Maximum,3450,9.45,Ascending,8528,Random Forest,0.495
+B: Launch at Solar Maximum,3450,9.45,Ascending,8528,SVM,0.5
+B: Launch at Solar Maximum,3450,9.45,Ascending,8528,Neural Network,0.51
+B: Launch at Solar Maximum,3480,9.53,Ascending,8618,HDC,0.8216666666666667
+B: Launch at Solar Maximum,3480,9.53,Ascending,8618,Random Forest,0.49166666666666664
+B: Launch at Solar Maximum,3480,9.53,Ascending,8618,SVM,0.5
+B: Launch at Solar Maximum,3480,9.53,Ascending,8618,Neural Network,0.5083333333333333
+B: Launch at Solar Maximum,3510,9.62,Ascending,8708,HDC,0.82
+B: Launch at Solar Maximum,3510,9.62,Ascending,8708,Random Forest,0.49916666666666665
+B: Launch at Solar Maximum,3510,9.62,Ascending,8708,SVM,0.5
+B: Launch at Solar Maximum,3510,9.62,Ascending,8708,Neural Network,0.5091666666666667
+B: Launch at Solar Maximum,3540,9.7,Ascending,8798,HDC,0.8091666666666667
+B: Launch at Solar Maximum,3540,9.7,Ascending,8798,Random Forest,0.4975
+B: Launch at Solar Maximum,3540,9.7,Ascending,8798,SVM,0.5
+B: Launch at Solar Maximum,3540,9.7,Ascending,8798,Neural Network,0.51
+B: Launch at Solar Maximum,3570,9.78,Ascending,8888,HDC,0.8091666666666667
+B: Launch at Solar Maximum,3570,9.78,Ascending,8888,Random Forest,0.49333333333333335
+B: Launch at Solar Maximum,3570,9.78,Ascending,8888,SVM,0.5
+B: Launch at Solar Maximum,3570,9.78,Ascending,8888,Neural Network,0.5091666666666667
+B: Launch at Solar Maximum,3600,9.86,Ascending,8978,HDC,0.8083333333333333
+B: Launch at Solar Maximum,3600,9.86,Ascending,8978,Random Forest,0.49416666666666664
+B: Launch at Solar Maximum,3600,9.86,Ascending,8978,SVM,0.5
+B: Launch at Solar Maximum,3600,9.86,Ascending,8978,Neural Network,0.5091666666666667
+B: Launch at Solar Maximum,3630,9.95,Ascending,9068,HDC,0.8058333333333333
+B: Launch at Solar Maximum,3630,9.95,Ascending,9068,Random Forest,0.49916666666666665
+B: Launch at Solar Maximum,3630,9.95,Ascending,9068,SVM,0.5
+B: Launch at Solar Maximum,3630,9.95,Ascending,9068,Neural Network,0.5125
+B: Launch at Solar Maximum,3649,10.0,Ascending,9125,HDC,0.8041666666666667
+B: Launch at Solar Maximum,3649,10.0,Ascending,9125,Random Forest,0.49583333333333335
+B: Launch at Solar Maximum,3649,10.0,Ascending,9125,SVM,0.5
+B: Launch at Solar Maximum,3649,10.0,Ascending,9125,Neural Network,0.5075
+C: Active Cycle + SPE Events,0,0.0,Ascending,3,HDC,0.9441666666666667
+C: Active Cycle + SPE Events,0,0.0,Ascending,3,Random Forest,0.9791666666666666
+C: Active Cycle + SPE Events,0,0.0,Ascending,3,SVM,0.9683333333333334
+C: Active Cycle + SPE Events,0,0.0,Ascending,3,Neural Network,0.97
+C: Active Cycle + SPE Events,30,0.08,Ascending,93,HDC,0.9458333333333333
+C: Active Cycle + SPE Events,30,0.08,Ascending,93,Random Forest,0.6791666666666667
+C: Active Cycle + SPE Events,30,0.08,Ascending,93,SVM,0.9683333333333334
+C: Active Cycle + SPE Events,30,0.08,Ascending,93,Neural Network,0.9691666666666666
+C: Active Cycle + SPE Events,60,0.16,Ascending,183,HDC,0.945
+C: Active Cycle + SPE Events,60,0.16,Ascending,183,Random Forest,0.48
+C: Active Cycle + SPE Events,60,0.16,Ascending,183,SVM,0.9691666666666666
+C: Active Cycle + SPE Events,60,0.16,Ascending,183,Neural Network,0.9691666666666666
+C: Active Cycle + SPE Events,90,0.25,Ascending,273,HDC,0.945
+C: Active Cycle + SPE Events,90,0.25,Ascending,273,Random Forest,0.4325
+C: Active Cycle + SPE Events,90,0.25,Ascending,273,SVM,0.9666666666666667
+C: Active Cycle + SPE Events,90,0.25,Ascending,273,Neural Network,0.9658333333333333
+C: Active Cycle + SPE Events,120,0.33,Ascending,363,HDC,0.9441666666666667
+C: Active Cycle + SPE Events,120,0.33,Ascending,363,Random Forest,0.4175
+C: Active Cycle + SPE Events,120,0.33,Ascending,363,SVM,0.9658333333333333
+C: Active Cycle + SPE Events,120,0.33,Ascending,363,Neural Network,0.945
+C: Active Cycle + SPE Events,150,0.41,Ascending,453,HDC,0.945
+C: Active Cycle + SPE Events,150,0.41,Ascending,453,Random Forest,0.42
+C: Active Cycle + SPE Events,150,0.41,Ascending,453,SVM,0.9491666666666667
+C: Active Cycle + SPE Events,150,0.41,Ascending,453,Neural Network,0.9016666666666666
+C: Active Cycle + SPE Events,180,0.49,Ascending,543,HDC,0.9433333333333334
+C: Active Cycle + SPE Events,180,0.49,Ascending,543,Random Forest,0.4216666666666667
+C: Active Cycle + SPE Events,180,0.49,Ascending,543,SVM,0.9391666666666667
+C: Active Cycle + SPE Events,180,0.49,Ascending,543,Neural Network,0.8541666666666666
+C: Active Cycle + SPE Events,210,0.58,Ascending,633,HDC,0.9366666666666666
+C: Active Cycle + SPE Events,210,0.58,Ascending,633,Random Forest,0.43333333333333335
+C: Active Cycle + SPE Events,210,0.58,Ascending,633,SVM,0.9191666666666667
+C: Active Cycle + SPE Events,210,0.58,Ascending,633,Neural Network,0.8233333333333334
+C: Active Cycle + SPE Events,240,0.66,Ascending,723,HDC,0.9366666666666666
+C: Active Cycle + SPE Events,240,0.66,Ascending,723,Random Forest,0.44666666666666666
+C: Active Cycle + SPE Events,240,0.66,Ascending,723,SVM,0.8933333333333333
+C: Active Cycle + SPE Events,240,0.66,Ascending,723,Neural Network,0.7775
+C: Active Cycle + SPE Events,270,0.74,Ascending,813,HDC,0.9333333333333333
+C: Active Cycle + SPE Events,270,0.74,Ascending,813,Random Forest,0.43833333333333335
+C: Active Cycle + SPE Events,270,0.74,Ascending,813,SVM,0.8691666666666666
+C: Active Cycle + SPE Events,270,0.74,Ascending,813,Neural Network,0.7158333333333333
+C: Active Cycle + SPE Events,300,0.82,Ascending,903,HDC,0.9383333333333334
+C: Active Cycle + SPE Events,300,0.82,Ascending,903,Random Forest,0.4608333333333333
+C: Active Cycle + SPE Events,300,0.82,Ascending,903,SVM,0.8666666666666667
+C: Active Cycle + SPE Events,300,0.82,Ascending,903,Neural Network,0.7058333333333333
+C: Active Cycle + SPE Events,330,0.9,Ascending,993,HDC,0.9366666666666666
+C: Active Cycle + SPE Events,330,0.9,Ascending,993,Random Forest,0.44666666666666666
+C: Active Cycle + SPE Events,330,0.9,Ascending,993,SVM,0.8283333333333334
+C: Active Cycle + SPE Events,330,0.9,Ascending,993,Neural Network,0.6683333333333333
+C: Active Cycle + SPE Events,360,0.99,Ascending,1083,HDC,0.935
+C: Active Cycle + SPE Events,360,0.99,Ascending,1083,Random Forest,0.4725
+C: Active Cycle + SPE Events,360,0.99,Ascending,1083,SVM,0.8166666666666667
+C: Active Cycle + SPE Events,360,0.99,Ascending,1083,Neural Network,0.645
+C: Active Cycle + SPE Events,390,1.07,Ascending,1173,HDC,0.9325
+C: Active Cycle + SPE Events,390,1.07,Ascending,1173,Random Forest,0.4741666666666667
+C: Active Cycle + SPE Events,390,1.07,Ascending,1173,SVM,0.7983333333333333
+C: Active Cycle + SPE Events,390,1.07,Ascending,1173,Neural Network,0.6333333333333333
+C: Active Cycle + SPE Events,420,1.15,Ascending,1263,HDC,0.9375
+C: Active Cycle + SPE Events,420,1.15,Ascending,1263,Random Forest,0.4666666666666667
+C: Active Cycle + SPE Events,420,1.15,Ascending,1263,SVM,0.7658333333333334
+C: Active Cycle + SPE Events,420,1.15,Ascending,1263,Neural Network,0.6191666666666666
+C: Active Cycle + SPE Events,450,1.23,Ascending,1353,HDC,0.9308333333333333
+C: Active Cycle + SPE Events,450,1.23,Ascending,1353,Random Forest,0.4741666666666667
+C: Active Cycle + SPE Events,450,1.23,Ascending,1353,SVM,0.7591666666666667
+C: Active Cycle + SPE Events,450,1.23,Ascending,1353,Neural Network,0.5908333333333333
+C: Active Cycle + SPE Events,480,1.32,Ascending,1443,HDC,0.9308333333333333
+C: Active Cycle + SPE Events,480,1.32,Ascending,1443,Random Forest,0.4766666666666667
+C: Active Cycle + SPE Events,480,1.32,Ascending,1443,SVM,0.7275
+C: Active Cycle + SPE Events,480,1.32,Ascending,1443,Neural Network,0.5758333333333333
+C: Active Cycle + SPE Events,510,1.4,Ascending,1533,HDC,0.9325
+C: Active Cycle + SPE Events,510,1.4,Ascending,1533,Random Forest,0.475
+C: Active Cycle + SPE Events,510,1.4,Ascending,1533,SVM,0.6916666666666667
+C: Active Cycle + SPE Events,510,1.4,Ascending,1533,Neural Network,0.5733333333333334
+C: Active Cycle + SPE Events,540,1.48,Ascending,1623,HDC,0.9333333333333333
+C: Active Cycle + SPE Events,540,1.48,Ascending,1623,Random Forest,0.4816666666666667
+C: Active Cycle + SPE Events,540,1.48,Ascending,1623,SVM,0.71
+C: Active Cycle + SPE Events,540,1.48,Ascending,1623,Neural Network,0.5825
+C: Active Cycle + SPE Events,570,1.56,Ascending,1713,HDC,0.93
+C: Active Cycle + SPE Events,570,1.56,Ascending,1713,Random Forest,0.47333333333333333
+C: Active Cycle + SPE Events,570,1.56,Ascending,1713,SVM,0.6691666666666667
+C: Active Cycle + SPE Events,570,1.56,Ascending,1713,Neural Network,0.5666666666666667
+C: Active Cycle + SPE Events,600,1.64,Ascending,1803,HDC,0.9275
+C: Active Cycle + SPE Events,600,1.64,Ascending,1803,Random Forest,0.4825
+C: Active Cycle + SPE Events,600,1.64,Ascending,1803,SVM,0.6658333333333334
+C: Active Cycle + SPE Events,600,1.64,Ascending,1803,Neural Network,0.56
+C: Active Cycle + SPE Events,630,1.73,Ascending,1893,HDC,0.925
+C: Active Cycle + SPE Events,630,1.73,Ascending,1893,Random Forest,0.48
+C: Active Cycle + SPE Events,630,1.73,Ascending,1893,SVM,0.6391666666666667
+C: Active Cycle + SPE Events,630,1.73,Ascending,1893,Neural Network,0.5466666666666666
+C: Active Cycle + SPE Events,660,1.81,Ascending,1983,HDC,0.93
+C: Active Cycle + SPE Events,660,1.81,Ascending,1983,Random Forest,0.4891666666666667
+C: Active Cycle + SPE Events,660,1.81,Ascending,1983,SVM,0.6241666666666666
+C: Active Cycle + SPE Events,660,1.81,Ascending,1983,Neural Network,0.5616666666666666
+C: Active Cycle + SPE Events,690,1.89,Ascending,2073,HDC,0.9275
+C: Active Cycle + SPE Events,690,1.89,Ascending,2073,Random Forest,0.49083333333333334
+C: Active Cycle + SPE Events,690,1.89,Ascending,2073,SVM,0.6041666666666666
+C: Active Cycle + SPE Events,690,1.89,Ascending,2073,Neural Network,0.56
+C: Active Cycle + SPE Events,720,1.97,Ascending,2163,HDC,0.9233333333333333
+C: Active Cycle + SPE Events,720,1.97,Ascending,2163,Random Forest,0.4766666666666667
+C: Active Cycle + SPE Events,720,1.97,Ascending,2163,SVM,0.5866666666666667
+C: Active Cycle + SPE Events,720,1.97,Ascending,2163,Neural Network,0.54
+C: Active Cycle + SPE Events,750,2.05,Solar Maximum,2295,HDC,0.9266666666666666
+C: Active Cycle + SPE Events,750,2.05,Solar Maximum,2295,Random Forest,0.4791666666666667
+C: Active Cycle + SPE Events,750,2.05,Solar Maximum,2295,SVM,0.5608333333333333
+C: Active Cycle + SPE Events,750,2.05,Solar Maximum,2295,Neural Network,0.5525
+C: Active Cycle + SPE Events,780,2.14,Solar Maximum,2445,HDC,0.9225
+C: Active Cycle + SPE Events,780,2.14,Solar Maximum,2445,Random Forest,0.49333333333333335
+C: Active Cycle + SPE Events,780,2.14,Solar Maximum,2445,SVM,0.5258333333333334
+C: Active Cycle + SPE Events,780,2.14,Solar Maximum,2445,Neural Network,0.5266666666666666
+C: Active Cycle + SPE Events,810,2.22,Solar Maximum,2595,HDC,0.9216666666666666
+C: Active Cycle + SPE Events,810,2.22,Solar Maximum,2595,Random Forest,0.4891666666666667
+C: Active Cycle + SPE Events,810,2.22,Solar Maximum,2595,SVM,0.5108333333333334
+C: Active Cycle + SPE Events,810,2.22,Solar Maximum,2595,Neural Network,0.5416666666666666
+C: Active Cycle + SPE Events,840,2.3,Solar Maximum,2880,HDC,0.9216666666666666
+C: Active Cycle + SPE Events,840,2.3,Solar Maximum,2880,Random Forest,0.48333333333333334
+C: Active Cycle + SPE Events,840,2.3,Solar Maximum,2880,SVM,0.5
+C: Active Cycle + SPE Events,840,2.3,Solar Maximum,2880,Neural Network,0.5258333333333334
+C: Active Cycle + SPE Events,870,2.38,Solar Maximum,3030,HDC,0.925
+C: Active Cycle + SPE Events,870,2.38,Solar Maximum,3030,Random Forest,0.4866666666666667
+C: Active Cycle + SPE Events,870,2.38,Solar Maximum,3030,SVM,0.5
+C: Active Cycle + SPE Events,870,2.38,Solar Maximum,3030,Neural Network,0.5308333333333334
+C: Active Cycle + SPE Events,900,2.47,Solar Maximum,3180,HDC,0.9283333333333333
+C: Active Cycle + SPE Events,900,2.47,Solar Maximum,3180,Random Forest,0.495
+C: Active Cycle + SPE Events,900,2.47,Solar Maximum,3180,SVM,0.5
+C: Active Cycle + SPE Events,900,2.47,Solar Maximum,3180,Neural Network,0.5341666666666667
+C: Active Cycle + SPE Events,930,2.55,Solar Maximum,3330,HDC,0.925
+C: Active Cycle + SPE Events,930,2.55,Solar Maximum,3330,Random Forest,0.495
+C: Active Cycle + SPE Events,930,2.55,Solar Maximum,3330,SVM,0.5
+C: Active Cycle + SPE Events,930,2.55,Solar Maximum,3330,Neural Network,0.5275
+C: Active Cycle + SPE Events,960,2.63,Solar Maximum,3615,HDC,0.9191666666666667
+C: Active Cycle + SPE Events,960,2.63,Solar Maximum,3615,Random Forest,0.49166666666666664
+C: Active Cycle + SPE Events,960,2.63,Solar Maximum,3615,SVM,0.5
+C: Active Cycle + SPE Events,960,2.63,Solar Maximum,3615,Neural Network,0.5225
+C: Active Cycle + SPE Events,990,2.71,Solar Maximum,4035,HDC,0.9108333333333334
+C: Active Cycle + SPE Events,990,2.71,Solar Maximum,4035,Random Forest,0.4875
+C: Active Cycle + SPE Events,990,2.71,Solar Maximum,4035,SVM,0.5
+C: Active Cycle + SPE Events,990,2.71,Solar Maximum,4035,Neural Network,0.5233333333333333
+C: Active Cycle + SPE Events,1020,2.79,Solar Maximum,4320,HDC,0.91
+C: Active Cycle + SPE Events,1020,2.79,Solar Maximum,4320,Random Forest,0.49
+C: Active Cycle + SPE Events,1020,2.79,Solar Maximum,4320,SVM,0.5
+C: Active Cycle + SPE Events,1020,2.79,Solar Maximum,4320,Neural Network,0.5166666666666667
+C: Active Cycle + SPE Events,1050,2.88,Solar Maximum,4470,HDC,0.9091666666666667
+C: Active Cycle + SPE Events,1050,2.88,Solar Maximum,4470,Random Forest,0.49333333333333335
+C: Active Cycle + SPE Events,1050,2.88,Solar Maximum,4470,SVM,0.5
+C: Active Cycle + SPE Events,1050,2.88,Solar Maximum,4470,Neural Network,0.5108333333333334
+C: Active Cycle + SPE Events,1080,2.96,Solar Maximum,4620,HDC,0.89
+C: Active Cycle + SPE Events,1080,2.96,Solar Maximum,4620,Random Forest,0.495
+C: Active Cycle + SPE Events,1080,2.96,Solar Maximum,4620,SVM,0.5
+C: Active Cycle + SPE Events,1080,2.96,Solar Maximum,4620,Neural Network,0.5183333333333333
+C: Active Cycle + SPE Events,1110,3.04,Solar Maximum,5040,HDC,0.8725
+C: Active Cycle + SPE Events,1110,3.04,Solar Maximum,5040,Random Forest,0.49666666666666665
+C: Active Cycle + SPE Events,1110,3.04,Solar Maximum,5040,SVM,0.5
+C: Active Cycle + SPE Events,1110,3.04,Solar Maximum,5040,Neural Network,0.5125
+C: Active Cycle + SPE Events,1140,3.12,Solar Maximum,5190,HDC,0.8866666666666667
+C: Active Cycle + SPE Events,1140,3.12,Solar Maximum,5190,Random Forest,0.4925
+C: Active Cycle + SPE Events,1140,3.12,Solar Maximum,5190,SVM,0.5
+C: Active Cycle + SPE Events,1140,3.12,Solar Maximum,5190,Neural Network,0.5125
+C: Active Cycle + SPE Events,1170,3.21,Solar Maximum,5340,HDC,0.8891666666666667
+C: Active Cycle + SPE Events,1170,3.21,Solar Maximum,5340,Random Forest,0.4925
+C: Active Cycle + SPE Events,1170,3.21,Solar Maximum,5340,SVM,0.5
+C: Active Cycle + SPE Events,1170,3.21,Solar Maximum,5340,Neural Network,0.515
+C: Active Cycle + SPE Events,1200,3.29,Solar Maximum,5490,HDC,0.8858333333333334
+C: Active Cycle + SPE Events,1200,3.29,Solar Maximum,5490,Random Forest,0.48583333333333334
+C: Active Cycle + SPE Events,1200,3.29,Solar Maximum,5490,SVM,0.5
+C: Active Cycle + SPE Events,1200,3.29,Solar Maximum,5490,Neural Network,0.5158333333333334
+C: Active Cycle + SPE Events,1230,3.37,Solar Maximum,5640,HDC,0.885
+C: Active Cycle + SPE Events,1230,3.37,Solar Maximum,5640,Random Forest,0.49416666666666664
+C: Active Cycle + SPE Events,1230,3.37,Solar Maximum,5640,SVM,0.5
+C: Active Cycle + SPE Events,1230,3.37,Solar Maximum,5640,Neural Network,0.5125
+C: Active Cycle + SPE Events,1260,3.45,Solar Maximum,5790,HDC,0.88
+C: Active Cycle + SPE Events,1260,3.45,Solar Maximum,5790,Random Forest,0.4925
+C: Active Cycle + SPE Events,1260,3.45,Solar Maximum,5790,SVM,0.5
+C: Active Cycle + SPE Events,1260,3.45,Solar Maximum,5790,Neural Network,0.5175
+C: Active Cycle + SPE Events,1290,3.53,Solar Maximum,5940,HDC,0.8841666666666667
+C: Active Cycle + SPE Events,1290,3.53,Solar Maximum,5940,Random Forest,0.4891666666666667
+C: Active Cycle + SPE Events,1290,3.53,Solar Maximum,5940,SVM,0.5
+C: Active Cycle + SPE Events,1290,3.53,Solar Maximum,5940,Neural Network,0.5141666666666667
+C: Active Cycle + SPE Events,1320,3.62,Solar Maximum,6090,HDC,0.8783333333333333
+C: Active Cycle + SPE Events,1320,3.62,Solar Maximum,6090,Random Forest,0.49333333333333335
+C: Active Cycle + SPE Events,1320,3.62,Solar Maximum,6090,SVM,0.5
+C: Active Cycle + SPE Events,1320,3.62,Solar Maximum,6090,Neural Network,0.5116666666666667
+C: Active Cycle + SPE Events,1350,3.7,Solar Maximum,6240,HDC,0.88
+C: Active Cycle + SPE Events,1350,3.7,Solar Maximum,6240,Random Forest,0.49916666666666665
+C: Active Cycle + SPE Events,1350,3.7,Solar Maximum,6240,SVM,0.5
+C: Active Cycle + SPE Events,1350,3.7,Solar Maximum,6240,Neural Network,0.5141666666666667
+C: Active Cycle + SPE Events,1380,3.78,Solar Maximum,6390,HDC,0.875
+C: Active Cycle + SPE Events,1380,3.78,Solar Maximum,6390,Random Forest,0.49333333333333335
+C: Active Cycle + SPE Events,1380,3.78,Solar Maximum,6390,SVM,0.5
+C: Active Cycle + SPE Events,1380,3.78,Solar Maximum,6390,Neural Network,0.5075
+C: Active Cycle + SPE Events,1410,3.86,Solar Maximum,6540,HDC,0.865
+C: Active Cycle + SPE Events,1410,3.86,Solar Maximum,6540,Random Forest,0.5041666666666667
+C: Active Cycle + SPE Events,1410,3.86,Solar Maximum,6540,SVM,0.5
+C: Active Cycle + SPE Events,1410,3.86,Solar Maximum,6540,Neural Network,0.5058333333333334
+C: Active Cycle + SPE Events,1440,3.95,Solar Maximum,6690,HDC,0.8558333333333333
+C: Active Cycle + SPE Events,1440,3.95,Solar Maximum,6690,Random Forest,0.49916666666666665
+C: Active Cycle + SPE Events,1440,3.95,Solar Maximum,6690,SVM,0.5
+C: Active Cycle + SPE Events,1440,3.95,Solar Maximum,6690,Neural Network,0.5116666666666667
+C: Active Cycle + SPE Events,1470,4.03,Solar Maximum,6840,HDC,0.8541666666666666
+C: Active Cycle + SPE Events,1470,4.03,Solar Maximum,6840,Random Forest,0.495
+C: Active Cycle + SPE Events,1470,4.03,Solar Maximum,6840,SVM,0.5
+C: Active Cycle + SPE Events,1470,4.03,Solar Maximum,6840,Neural Network,0.5141666666666667
+C: Active Cycle + SPE Events,1500,4.11,Solar Maximum,7125,HDC,0.8383333333333334
+C: Active Cycle + SPE Events,1500,4.11,Solar Maximum,7125,Random Forest,0.49583333333333335
+C: Active Cycle + SPE Events,1500,4.11,Solar Maximum,7125,SVM,0.5
+C: Active Cycle + SPE Events,1500,4.11,Solar Maximum,7125,Neural Network,0.505
+C: Active Cycle + SPE Events,1530,4.19,Solar Maximum,7275,HDC,0.8491666666666666
+C: Active Cycle + SPE Events,1530,4.19,Solar Maximum,7275,Random Forest,0.49
+C: Active Cycle + SPE Events,1530,4.19,Solar Maximum,7275,SVM,0.5
+C: Active Cycle + SPE Events,1530,4.19,Solar Maximum,7275,Neural Network,0.5158333333333334
+C: Active Cycle + SPE Events,1560,4.27,Solar Maximum,7425,HDC,0.8508333333333333
+C: Active Cycle + SPE Events,1560,4.27,Solar Maximum,7425,Random Forest,0.49166666666666664
+C: Active Cycle + SPE Events,1560,4.27,Solar Maximum,7425,SVM,0.5
+C: Active Cycle + SPE Events,1560,4.27,Solar Maximum,7425,Neural Network,0.5116666666666667
+C: Active Cycle + SPE Events,1590,4.36,Solar Maximum,7575,HDC,0.8333333333333334
+C: Active Cycle + SPE Events,1590,4.36,Solar Maximum,7575,Random Forest,0.49166666666666664
+C: Active Cycle + SPE Events,1590,4.36,Solar Maximum,7575,SVM,0.5
+C: Active Cycle + SPE Events,1590,4.36,Solar Maximum,7575,Neural Network,0.515
+C: Active Cycle + SPE Events,1620,4.44,Solar Maximum,7725,HDC,0.8283333333333334
+C: Active Cycle + SPE Events,1620,4.44,Solar Maximum,7725,Random Forest,0.49833333333333335
+C: Active Cycle + SPE Events,1620,4.44,Solar Maximum,7725,SVM,0.5
+C: Active Cycle + SPE Events,1620,4.44,Solar Maximum,7725,Neural Network,0.505
+C: Active Cycle + SPE Events,1650,4.52,Solar Maximum,7875,HDC,0.8275
+C: Active Cycle + SPE Events,1650,4.52,Solar Maximum,7875,Random Forest,0.49916666666666665
+C: Active Cycle + SPE Events,1650,4.52,Solar Maximum,7875,SVM,0.5
+C: Active Cycle + SPE Events,1650,4.52,Solar Maximum,7875,Neural Network,0.505
+C: Active Cycle + SPE Events,1680,4.6,Solar Maximum,8160,HDC,0.8083333333333333
+C: Active Cycle + SPE Events,1680,4.6,Solar Maximum,8160,Random Forest,0.495
+C: Active Cycle + SPE Events,1680,4.6,Solar Maximum,8160,SVM,0.5
+C: Active Cycle + SPE Events,1680,4.6,Solar Maximum,8160,Neural Network,0.5116666666666667
+C: Active Cycle + SPE Events,1710,4.68,Solar Maximum,8310,HDC,0.8016666666666666
+C: Active Cycle + SPE Events,1710,4.68,Solar Maximum,8310,Random Forest,0.49666666666666665
+C: Active Cycle + SPE Events,1710,4.68,Solar Maximum,8310,SVM,0.5
+C: Active Cycle + SPE Events,1710,4.68,Solar Maximum,8310,Neural Network,0.5083333333333333
+C: Active Cycle + SPE Events,1740,4.77,Solar Maximum,8460,HDC,0.8066666666666666
+C: Active Cycle + SPE Events,1740,4.77,Solar Maximum,8460,Random Forest,0.49416666666666664
+C: Active Cycle + SPE Events,1740,4.77,Solar Maximum,8460,SVM,0.5
+C: Active Cycle + SPE Events,1740,4.77,Solar Maximum,8460,Neural Network,0.505
+C: Active Cycle + SPE Events,1770,4.85,Solar Maximum,8610,HDC,0.81
+C: Active Cycle + SPE Events,1770,4.85,Solar Maximum,8610,Random Forest,0.49833333333333335
+C: Active Cycle + SPE Events,1770,4.85,Solar Maximum,8610,SVM,0.5
+C: Active Cycle + SPE Events,1770,4.85,Solar Maximum,8610,Neural Network,0.49666666666666665
+C: Active Cycle + SPE Events,1800,4.93,Solar Maximum,8760,HDC,0.8091666666666667
+C: Active Cycle + SPE Events,1800,4.93,Solar Maximum,8760,Random Forest,0.49916666666666665
+C: Active Cycle + SPE Events,1800,4.93,Solar Maximum,8760,SVM,0.5
+C: Active Cycle + SPE Events,1800,4.93,Solar Maximum,8760,Neural Network,0.5083333333333333
+C: Active Cycle + SPE Events,1830,5.01,Descending,9027,HDC,0.79
+C: Active Cycle + SPE Events,1830,5.01,Descending,9027,Random Forest,0.49833333333333335
+C: Active Cycle + SPE Events,1830,5.01,Descending,9027,SVM,0.5
+C: Active Cycle + SPE Events,1830,5.01,Descending,9027,Neural Network,0.5141666666666667
+C: Active Cycle + SPE Events,1860,5.1,Descending,9087,HDC,0.7966666666666666
+C: Active Cycle + SPE Events,1860,5.1,Descending,9087,Random Forest,0.495
+C: Active Cycle + SPE Events,1860,5.1,Descending,9087,SVM,0.5
+C: Active Cycle + SPE Events,1860,5.1,Descending,9087,Neural Network,0.5025
+C: Active Cycle + SPE Events,1890,5.18,Descending,9147,HDC,0.7983333333333333
+C: Active Cycle + SPE Events,1890,5.18,Descending,9147,Random Forest,0.49916666666666665
+C: Active Cycle + SPE Events,1890,5.18,Descending,9147,SVM,0.5
+C: Active Cycle + SPE Events,1890,5.18,Descending,9147,Neural Network,0.5058333333333334
+C: Active Cycle + SPE Events,1920,5.26,Descending,9207,HDC,0.7983333333333333
+C: Active Cycle + SPE Events,1920,5.26,Descending,9207,Random Forest,0.4925
+C: Active Cycle + SPE Events,1920,5.26,Descending,9207,SVM,0.5
+C: Active Cycle + SPE Events,1920,5.26,Descending,9207,Neural Network,0.5091666666666667
+C: Active Cycle + SPE Events,1950,5.34,Descending,9267,HDC,0.7908333333333334
+C: Active Cycle + SPE Events,1950,5.34,Descending,9267,Random Forest,0.49416666666666664
+C: Active Cycle + SPE Events,1950,5.34,Descending,9267,SVM,0.5
+C: Active Cycle + SPE Events,1950,5.34,Descending,9267,Neural Network,0.5108333333333334
+C: Active Cycle + SPE Events,1980,5.42,Descending,9327,HDC,0.7841666666666667
+C: Active Cycle + SPE Events,1980,5.42,Descending,9327,Random Forest,0.5
+C: Active Cycle + SPE Events,1980,5.42,Descending,9327,SVM,0.5
+C: Active Cycle + SPE Events,1980,5.42,Descending,9327,Neural Network,0.5041666666666667
+C: Active Cycle + SPE Events,2010,5.51,Descending,9387,HDC,0.7916666666666666
+C: Active Cycle + SPE Events,2010,5.51,Descending,9387,Random Forest,0.4975
+C: Active Cycle + SPE Events,2010,5.51,Descending,9387,SVM,0.5
+C: Active Cycle + SPE Events,2010,5.51,Descending,9387,Neural Network,0.5058333333333334
+C: Active Cycle + SPE Events,2040,5.59,Descending,9447,HDC,0.7866666666666666
+C: Active Cycle + SPE Events,2040,5.59,Descending,9447,Random Forest,0.49416666666666664
+C: Active Cycle + SPE Events,2040,5.59,Descending,9447,SVM,0.5
+C: Active Cycle + SPE Events,2040,5.59,Descending,9447,Neural Network,0.505
+C: Active Cycle + SPE Events,2070,5.67,Descending,9507,HDC,0.7808333333333334
+C: Active Cycle + SPE Events,2070,5.67,Descending,9507,Random Forest,0.49333333333333335
+C: Active Cycle + SPE Events,2070,5.67,Descending,9507,SVM,0.5
+C: Active Cycle + SPE Events,2070,5.67,Descending,9507,Neural Network,0.5091666666666667
+C: Active Cycle + SPE Events,2100,5.75,Descending,9567,HDC,0.7825
+C: Active Cycle + SPE Events,2100,5.75,Descending,9567,Random Forest,0.49583333333333335
+C: Active Cycle + SPE Events,2100,5.75,Descending,9567,SVM,0.5
+C: Active Cycle + SPE Events,2100,5.75,Descending,9567,Neural Network,0.5083333333333333
+C: Active Cycle + SPE Events,2130,5.84,Descending,9627,HDC,0.7866666666666666
+C: Active Cycle + SPE Events,2130,5.84,Descending,9627,Random Forest,0.49833333333333335
+C: Active Cycle + SPE Events,2130,5.84,Descending,9627,SVM,0.5
+C: Active Cycle + SPE Events,2130,5.84,Descending,9627,Neural Network,0.5125
+C: Active Cycle + SPE Events,2160,5.92,Descending,9687,HDC,0.7816666666666666
+C: Active Cycle + SPE Events,2160,5.92,Descending,9687,Random Forest,0.4975
+C: Active Cycle + SPE Events,2160,5.92,Descending,9687,SVM,0.5
+C: Active Cycle + SPE Events,2160,5.92,Descending,9687,Neural Network,0.5125
+C: Active Cycle + SPE Events,2190,6.0,Descending,9747,HDC,0.7775
+C: Active Cycle + SPE Events,2190,6.0,Descending,9747,Random Forest,0.4975
+C: Active Cycle + SPE Events,2190,6.0,Descending,9747,SVM,0.5
+C: Active Cycle + SPE Events,2190,6.0,Descending,9747,Neural Network,0.5041666666666667
+C: Active Cycle + SPE Events,2220,6.08,Descending,9807,HDC,0.78
+C: Active Cycle + SPE Events,2220,6.08,Descending,9807,Random Forest,0.49416666666666664
+C: Active Cycle + SPE Events,2220,6.08,Descending,9807,SVM,0.5
+C: Active Cycle + SPE Events,2220,6.08,Descending,9807,Neural Network,0.5041666666666667
+C: Active Cycle + SPE Events,2250,6.16,Descending,9867,HDC,0.7808333333333334
+C: Active Cycle + SPE Events,2250,6.16,Descending,9867,Random Forest,0.5016666666666667
+C: Active Cycle + SPE Events,2250,6.16,Descending,9867,SVM,0.5
+C: Active Cycle + SPE Events,2250,6.16,Descending,9867,Neural Network,0.51
+C: Active Cycle + SPE Events,2280,6.25,Descending,9927,HDC,0.7708333333333334
+C: Active Cycle + SPE Events,2280,6.25,Descending,9927,Random Forest,0.5
+C: Active Cycle + SPE Events,2280,6.25,Descending,9927,SVM,0.5
+C: Active Cycle + SPE Events,2280,6.25,Descending,9927,Neural Network,0.5025
+C: Active Cycle + SPE Events,2310,6.33,Descending,9987,HDC,0.7825
+C: Active Cycle + SPE Events,2310,6.33,Descending,9987,Random Forest,0.4975
+C: Active Cycle + SPE Events,2310,6.33,Descending,9987,SVM,0.5
+C: Active Cycle + SPE Events,2310,6.33,Descending,9987,Neural Network,0.5008333333333334
+C: Active Cycle + SPE Events,2340,6.41,Descending,10047,HDC,0.7741666666666667
+C: Active Cycle + SPE Events,2340,6.41,Descending,10047,Random Forest,0.5033333333333333
+C: Active Cycle + SPE Events,2340,6.41,Descending,10047,SVM,0.5
+C: Active Cycle + SPE Events,2340,6.41,Descending,10047,Neural Network,0.5041666666666667
+C: Active Cycle + SPE Events,2370,6.49,Descending,10107,HDC,0.7708333333333334
+C: Active Cycle + SPE Events,2370,6.49,Descending,10107,Random Forest,0.49333333333333335
+C: Active Cycle + SPE Events,2370,6.49,Descending,10107,SVM,0.5
+C: Active Cycle + SPE Events,2370,6.49,Descending,10107,Neural Network,0.5041666666666667
+C: Active Cycle + SPE Events,2400,6.58,Descending,10167,HDC,0.7625
+C: Active Cycle + SPE Events,2400,6.58,Descending,10167,Random Forest,0.4975
+C: Active Cycle + SPE Events,2400,6.58,Descending,10167,SVM,0.5
+C: Active Cycle + SPE Events,2400,6.58,Descending,10167,Neural Network,0.5083333333333333
+C: Active Cycle + SPE Events,2430,6.66,Descending,10227,HDC,0.7716666666666666
+C: Active Cycle + SPE Events,2430,6.66,Descending,10227,Random Forest,0.49416666666666664
+C: Active Cycle + SPE Events,2430,6.66,Descending,10227,SVM,0.5
+C: Active Cycle + SPE Events,2430,6.66,Descending,10227,Neural Network,0.5075
+C: Active Cycle + SPE Events,2460,6.74,Descending,10287,HDC,0.7658333333333334
+C: Active Cycle + SPE Events,2460,6.74,Descending,10287,Random Forest,0.49833333333333335
+C: Active Cycle + SPE Events,2460,6.74,Descending,10287,SVM,0.5
+C: Active Cycle + SPE Events,2460,6.74,Descending,10287,Neural Network,0.5075
+C: Active Cycle + SPE Events,2490,6.82,Descending,10347,HDC,0.7633333333333333
+C: Active Cycle + SPE Events,2490,6.82,Descending,10347,Random Forest,0.49666666666666665
+C: Active Cycle + SPE Events,2490,6.82,Descending,10347,SVM,0.5
+C: Active Cycle + SPE Events,2490,6.82,Descending,10347,Neural Network,0.5125
+C: Active Cycle + SPE Events,2520,6.9,Descending,10407,HDC,0.7658333333333334
+C: Active Cycle + SPE Events,2520,6.9,Descending,10407,Random Forest,0.5
+C: Active Cycle + SPE Events,2520,6.9,Descending,10407,SVM,0.5
+C: Active Cycle + SPE Events,2520,6.9,Descending,10407,Neural Network,0.5108333333333334
+C: Active Cycle + SPE Events,2550,6.99,Descending,10467,HDC,0.7608333333333334
+C: Active Cycle + SPE Events,2550,6.99,Descending,10467,Random Forest,0.4975
+C: Active Cycle + SPE Events,2550,6.99,Descending,10467,SVM,0.5
+C: Active Cycle + SPE Events,2550,6.99,Descending,10467,Neural Network,0.5008333333333334
+C: Active Cycle + SPE Events,2580,7.07,Solar Minimum,10501,HDC,0.7608333333333334
+C: Active Cycle + SPE Events,2580,7.07,Solar Minimum,10501,Random Forest,0.4975
+C: Active Cycle + SPE Events,2580,7.07,Solar Minimum,10501,SVM,0.5
+C: Active Cycle + SPE Events,2580,7.07,Solar Minimum,10501,Neural Network,0.5058333333333334
+C: Active Cycle + SPE Events,2610,7.15,Solar Minimum,10531,HDC,0.7625
+C: Active Cycle + SPE Events,2610,7.15,Solar Minimum,10531,Random Forest,0.49916666666666665
+C: Active Cycle + SPE Events,2610,7.15,Solar Minimum,10531,SVM,0.5
+C: Active Cycle + SPE Events,2610,7.15,Solar Minimum,10531,Neural Network,0.5
+C: Active Cycle + SPE Events,2640,7.23,Solar Minimum,10561,HDC,0.7525
+C: Active Cycle + SPE Events,2640,7.23,Solar Minimum,10561,Random Forest,0.4891666666666667
+C: Active Cycle + SPE Events,2640,7.23,Solar Minimum,10561,SVM,0.5
+C: Active Cycle + SPE Events,2640,7.23,Solar Minimum,10561,Neural Network,0.5066666666666667
+C: Active Cycle + SPE Events,2670,7.32,Solar Minimum,10591,HDC,0.7566666666666667
+C: Active Cycle + SPE Events,2670,7.32,Solar Minimum,10591,Random Forest,0.49833333333333335
+C: Active Cycle + SPE Events,2670,7.32,Solar Minimum,10591,SVM,0.5
+C: Active Cycle + SPE Events,2670,7.32,Solar Minimum,10591,Neural Network,0.5058333333333334
+C: Active Cycle + SPE Events,2700,7.4,Solar Minimum,10621,HDC,0.7525
+C: Active Cycle + SPE Events,2700,7.4,Solar Minimum,10621,Random Forest,0.49583333333333335
+C: Active Cycle + SPE Events,2700,7.4,Solar Minimum,10621,SVM,0.5
+C: Active Cycle + SPE Events,2700,7.4,Solar Minimum,10621,Neural Network,0.5091666666666667
+C: Active Cycle + SPE Events,2730,7.48,Solar Minimum,10651,HDC,0.7491666666666666
+C: Active Cycle + SPE Events,2730,7.48,Solar Minimum,10651,Random Forest,0.49083333333333334
+C: Active Cycle + SPE Events,2730,7.48,Solar Minimum,10651,SVM,0.5
+C: Active Cycle + SPE Events,2730,7.48,Solar Minimum,10651,Neural Network,0.505
+C: Active Cycle + SPE Events,2760,7.56,Solar Minimum,10681,HDC,0.7483333333333333
+C: Active Cycle + SPE Events,2760,7.56,Solar Minimum,10681,Random Forest,0.495
+C: Active Cycle + SPE Events,2760,7.56,Solar Minimum,10681,SVM,0.5
+C: Active Cycle + SPE Events,2760,7.56,Solar Minimum,10681,Neural Network,0.5133333333333333
+C: Active Cycle + SPE Events,2790,7.64,Solar Minimum,10711,HDC,0.74
+C: Active Cycle + SPE Events,2790,7.64,Solar Minimum,10711,Random Forest,0.49583333333333335
+C: Active Cycle + SPE Events,2790,7.64,Solar Minimum,10711,SVM,0.5
+C: Active Cycle + SPE Events,2790,7.64,Solar Minimum,10711,Neural Network,0.5091666666666667
+C: Active Cycle + SPE Events,2820,7.73,Solar Minimum,10741,HDC,0.73
+C: Active Cycle + SPE Events,2820,7.73,Solar Minimum,10741,Random Forest,0.49416666666666664
+C: Active Cycle + SPE Events,2820,7.73,Solar Minimum,10741,SVM,0.5
+C: Active Cycle + SPE Events,2820,7.73,Solar Minimum,10741,Neural Network,0.5058333333333334
+C: Active Cycle + SPE Events,2850,7.81,Solar Minimum,10771,HDC,0.7283333333333334
+C: Active Cycle + SPE Events,2850,7.81,Solar Minimum,10771,Random Forest,0.49
+C: Active Cycle + SPE Events,2850,7.81,Solar Minimum,10771,SVM,0.5
+C: Active Cycle + SPE Events,2850,7.81,Solar Minimum,10771,Neural Network,0.5075
+C: Active Cycle + SPE Events,2880,7.89,Solar Minimum,10801,HDC,0.7216666666666667
+C: Active Cycle + SPE Events,2880,7.89,Solar Minimum,10801,Random Forest,0.4975
+C: Active Cycle + SPE Events,2880,7.89,Solar Minimum,10801,SVM,0.5
+C: Active Cycle + SPE Events,2880,7.89,Solar Minimum,10801,Neural Network,0.5108333333333334
+C: Active Cycle + SPE Events,2910,7.97,Solar Minimum,10831,HDC,0.72
+C: Active Cycle + SPE Events,2910,7.97,Solar Minimum,10831,Random Forest,0.49833333333333335
+C: Active Cycle + SPE Events,2910,7.97,Solar Minimum,10831,SVM,0.5
+C: Active Cycle + SPE Events,2910,7.97,Solar Minimum,10831,Neural Network,0.51
+C: Active Cycle + SPE Events,2940,8.05,Solar Minimum,10861,HDC,0.7183333333333334
+C: Active Cycle + SPE Events,2940,8.05,Solar Minimum,10861,Random Forest,0.495
+C: Active Cycle + SPE Events,2940,8.05,Solar Minimum,10861,SVM,0.5
+C: Active Cycle + SPE Events,2940,8.05,Solar Minimum,10861,Neural Network,0.49833333333333335
+C: Active Cycle + SPE Events,2970,8.14,Solar Minimum,10891,HDC,0.7208333333333333
+C: Active Cycle + SPE Events,2970,8.14,Solar Minimum,10891,Random Forest,0.49333333333333335
+C: Active Cycle + SPE Events,2970,8.14,Solar Minimum,10891,SVM,0.5
+C: Active Cycle + SPE Events,2970,8.14,Solar Minimum,10891,Neural Network,0.5025
+C: Active Cycle + SPE Events,3000,8.22,Solar Minimum,10921,HDC,0.7183333333333334
+C: Active Cycle + SPE Events,3000,8.22,Solar Minimum,10921,Random Forest,0.4975
+C: Active Cycle + SPE Events,3000,8.22,Solar Minimum,10921,SVM,0.5
+C: Active Cycle + SPE Events,3000,8.22,Solar Minimum,10921,Neural Network,0.5091666666666667
+C: Active Cycle + SPE Events,3030,8.3,Solar Minimum,10951,HDC,0.715
+C: Active Cycle + SPE Events,3030,8.3,Solar Minimum,10951,Random Forest,0.49583333333333335
+C: Active Cycle + SPE Events,3030,8.3,Solar Minimum,10951,SVM,0.5
+C: Active Cycle + SPE Events,3030,8.3,Solar Minimum,10951,Neural Network,0.5058333333333334
+C: Active Cycle + SPE Events,3060,8.38,Solar Minimum,10981,HDC,0.7125
+C: Active Cycle + SPE Events,3060,8.38,Solar Minimum,10981,Random Forest,0.5033333333333333
+C: Active Cycle + SPE Events,3060,8.38,Solar Minimum,10981,SVM,0.5
+C: Active Cycle + SPE Events,3060,8.38,Solar Minimum,10981,Neural Network,0.51
+C: Active Cycle + SPE Events,3090,8.47,Solar Minimum,11011,HDC,0.7116666666666667
+C: Active Cycle + SPE Events,3090,8.47,Solar Minimum,11011,Random Forest,0.49666666666666665
+C: Active Cycle + SPE Events,3090,8.47,Solar Minimum,11011,SVM,0.5
+C: Active Cycle + SPE Events,3090,8.47,Solar Minimum,11011,Neural Network,0.5075
+C: Active Cycle + SPE Events,3120,8.55,Solar Minimum,11041,HDC,0.7116666666666667
+C: Active Cycle + SPE Events,3120,8.55,Solar Minimum,11041,Random Forest,0.49916666666666665
+C: Active Cycle + SPE Events,3120,8.55,Solar Minimum,11041,SVM,0.5
+C: Active Cycle + SPE Events,3120,8.55,Solar Minimum,11041,Neural Network,0.5158333333333334
+C: Active Cycle + SPE Events,3150,8.63,Solar Minimum,11071,HDC,0.7025
+C: Active Cycle + SPE Events,3150,8.63,Solar Minimum,11071,Random Forest,0.5008333333333334
+C: Active Cycle + SPE Events,3150,8.63,Solar Minimum,11071,SVM,0.5
+C: Active Cycle + SPE Events,3150,8.63,Solar Minimum,11071,Neural Network,0.5158333333333334
+C: Active Cycle + SPE Events,3180,8.71,Solar Minimum,11101,HDC,0.7041666666666667
+C: Active Cycle + SPE Events,3180,8.71,Solar Minimum,11101,Random Forest,0.49583333333333335
+C: Active Cycle + SPE Events,3180,8.71,Solar Minimum,11101,SVM,0.5
+C: Active Cycle + SPE Events,3180,8.71,Solar Minimum,11101,Neural Network,0.5033333333333333
+C: Active Cycle + SPE Events,3210,8.79,Solar Minimum,11131,HDC,0.7158333333333333
+C: Active Cycle + SPE Events,3210,8.79,Solar Minimum,11131,Random Forest,0.49666666666666665
+C: Active Cycle + SPE Events,3210,8.79,Solar Minimum,11131,SVM,0.5
+C: Active Cycle + SPE Events,3210,8.79,Solar Minimum,11131,Neural Network,0.5133333333333333
+C: Active Cycle + SPE Events,3240,8.88,Solar Minimum,11161,HDC,0.7158333333333333
+C: Active Cycle + SPE Events,3240,8.88,Solar Minimum,11161,Random Forest,0.495
+C: Active Cycle + SPE Events,3240,8.88,Solar Minimum,11161,SVM,0.5
+C: Active Cycle + SPE Events,3240,8.88,Solar Minimum,11161,Neural Network,0.5116666666666667
+C: Active Cycle + SPE Events,3270,8.96,Solar Minimum,11191,HDC,0.7175
+C: Active Cycle + SPE Events,3270,8.96,Solar Minimum,11191,Random Forest,0.49666666666666665
+C: Active Cycle + SPE Events,3270,8.96,Solar Minimum,11191,SVM,0.5
+C: Active Cycle + SPE Events,3270,8.96,Solar Minimum,11191,Neural Network,0.51
+C: Active Cycle + SPE Events,3300,9.04,Solar Minimum,11221,HDC,0.6975
+C: Active Cycle + SPE Events,3300,9.04,Solar Minimum,11221,Random Forest,0.48833333333333334
+C: Active Cycle + SPE Events,3300,9.04,Solar Minimum,11221,SVM,0.5
+C: Active Cycle + SPE Events,3300,9.04,Solar Minimum,11221,Neural Network,0.5175
+C: Active Cycle + SPE Events,3330,9.12,Solar Minimum,11251,HDC,0.6983333333333334
+C: Active Cycle + SPE Events,3330,9.12,Solar Minimum,11251,Random Forest,0.49583333333333335
+C: Active Cycle + SPE Events,3330,9.12,Solar Minimum,11251,SVM,0.5
+C: Active Cycle + SPE Events,3330,9.12,Solar Minimum,11251,Neural Network,0.51
+C: Active Cycle + SPE Events,3360,9.21,Solar Minimum,11281,HDC,0.6925
+C: Active Cycle + SPE Events,3360,9.21,Solar Minimum,11281,Random Forest,0.5008333333333334
+C: Active Cycle + SPE Events,3360,9.21,Solar Minimum,11281,SVM,0.5
+C: Active Cycle + SPE Events,3360,9.21,Solar Minimum,11281,Neural Network,0.5058333333333334
+C: Active Cycle + SPE Events,3390,9.29,Solar Minimum,11311,HDC,0.7
+C: Active Cycle + SPE Events,3390,9.29,Solar Minimum,11311,Random Forest,0.49666666666666665
+C: Active Cycle + SPE Events,3390,9.29,Solar Minimum,11311,SVM,0.5
+C: Active Cycle + SPE Events,3390,9.29,Solar Minimum,11311,Neural Network,0.5041666666666667
+C: Active Cycle + SPE Events,3420,9.37,Solar Minimum,11341,HDC,0.6983333333333334
+C: Active Cycle + SPE Events,3420,9.37,Solar Minimum,11341,Random Forest,0.49583333333333335
+C: Active Cycle + SPE Events,3420,9.37,Solar Minimum,11341,SVM,0.5
+C: Active Cycle + SPE Events,3420,9.37,Solar Minimum,11341,Neural Network,0.51
+C: Active Cycle + SPE Events,3450,9.45,Solar Minimum,11371,HDC,0.7
+C: Active Cycle + SPE Events,3450,9.45,Solar Minimum,11371,Random Forest,0.5025
+C: Active Cycle + SPE Events,3450,9.45,Solar Minimum,11371,SVM,0.5
+C: Active Cycle + SPE Events,3450,9.45,Solar Minimum,11371,Neural Network,0.5066666666666667
+C: Active Cycle + SPE Events,3480,9.53,Solar Minimum,11401,HDC,0.6983333333333334
+C: Active Cycle + SPE Events,3480,9.53,Solar Minimum,11401,Random Forest,0.495
+C: Active Cycle + SPE Events,3480,9.53,Solar Minimum,11401,SVM,0.5
+C: Active Cycle + SPE Events,3480,9.53,Solar Minimum,11401,Neural Network,0.5041666666666667
+C: Active Cycle + SPE Events,3510,9.62,Solar Minimum,11431,HDC,0.695
+C: Active Cycle + SPE Events,3510,9.62,Solar Minimum,11431,Random Forest,0.5016666666666667
+C: Active Cycle + SPE Events,3510,9.62,Solar Minimum,11431,SVM,0.5
+C: Active Cycle + SPE Events,3510,9.62,Solar Minimum,11431,Neural Network,0.51
+C: Active Cycle + SPE Events,3540,9.7,Solar Minimum,11461,HDC,0.6983333333333334
+C: Active Cycle + SPE Events,3540,9.7,Solar Minimum,11461,Random Forest,0.4866666666666667
+C: Active Cycle + SPE Events,3540,9.7,Solar Minimum,11461,SVM,0.5
+C: Active Cycle + SPE Events,3540,9.7,Solar Minimum,11461,Neural Network,0.5066666666666667
+C: Active Cycle + SPE Events,3570,9.78,Solar Minimum,11491,HDC,0.6933333333333334
+C: Active Cycle + SPE Events,3570,9.78,Solar Minimum,11491,Random Forest,0.4925
+C: Active Cycle + SPE Events,3570,9.78,Solar Minimum,11491,SVM,0.5
+C: Active Cycle + SPE Events,3570,9.78,Solar Minimum,11491,Neural Network,0.5066666666666667
+C: Active Cycle + SPE Events,3600,9.86,Solar Minimum,11521,HDC,0.7041666666666667
+C: Active Cycle + SPE Events,3600,9.86,Solar Minimum,11521,Random Forest,0.49833333333333335
+C: Active Cycle + SPE Events,3600,9.86,Solar Minimum,11521,SVM,0.5
+C: Active Cycle + SPE Events,3600,9.86,Solar Minimum,11521,Neural Network,0.5041666666666667
+C: Active Cycle + SPE Events,3630,9.95,Solar Minimum,11551,HDC,0.6933333333333334
+C: Active Cycle + SPE Events,3630,9.95,Solar Minimum,11551,Random Forest,0.49583333333333335
+C: Active Cycle + SPE Events,3630,9.95,Solar Minimum,11551,SVM,0.5
+C: Active Cycle + SPE Events,3630,9.95,Solar Minimum,11551,Neural Network,0.5083333333333333
+C: Active Cycle + SPE Events,3649,10.0,Solar Minimum,11570,HDC,0.6883333333333334
+C: Active Cycle + SPE Events,3649,10.0,Solar Minimum,11570,Random Forest,0.5008333333333334
+C: Active Cycle + SPE Events,3649,10.0,Solar Minimum,11570,SVM,0.5
+C: Active Cycle + SPE Events,3649,10.0,Solar Minimum,11570,Neural Network,0.5016666666666667
